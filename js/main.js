@@ -1,0 +1,177 @@
+
+(function(){
+
+// Legal sections
+function openLegal(id) {
+  document.querySelectorAll('.legal-section').forEach(function(s){ s.classList.remove('active'); });
+  var el = document.getElementById(id);
+  if(el){ el.classList.add('active'); el.scrollIntoView({behavior:'smooth',block:'start'}); }
+}
+function closeLegal(id) {
+  var el = document.getElementById(id);
+  if(el){ el.classList.remove('active'); window.scrollTo({top:document.body.scrollHeight,behavior:'smooth'}); }
+}
+
+window.openLegal = openLegal;
+window.closeLegal = closeLegal;
+
+  // --- Nav scroll state ---
+  var nav = document.getElementById('nav');
+  var stt = document.getElementById('stt');
+  function onScroll(){
+    var y = window.scrollY;
+    nav.classList.toggle('bg', y > 40);
+    stt.classList.toggle('show', y > 600);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // --- Hamburger ---
+  var hB = document.getElementById('hB');
+  var mV = document.getElementById('mV');
+  var mX = document.getElementById('mX');
+  hB.addEventListener('click', function(){ mV.classList.add('open'); });
+  mX.addEventListener('click', function(){ mV.classList.remove('open'); });
+  window.cM = function(){ mV.classList.remove('open'); };
+
+  // --- Reveal on scroll ---
+  var rvEls = document.querySelectorAll('[rv]');
+  var rvObs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        e.target.classList.add('on');
+        rvObs.unobserve(e.target);
+      }
+    });
+  }, {threshold: 0.08});
+  rvEls.forEach(function(el){ rvObs.observe(el); });
+
+  // --- Counter animation ---
+  function animCount(el, target, dur){
+    var start = 0, step = target / (dur / 16);
+    var t = setInterval(function(){
+      start = Math.min(start + step, target);
+      el.textContent = Math.round(start);
+      if(start >= target) clearInterval(t);
+    }, 16);
+  }
+  var countObs = new IntersectionObserver(function(entries){
+    entries.forEach(function(e){
+      if(e.isIntersecting){
+        var el = e.target;
+        animCount(el, parseInt(el.dataset.count, 10), 1200);
+        countObs.unobserve(el);
+      }
+    });
+  }, {threshold: 0.5});
+  document.querySelectorAll('[data-count]').forEach(function(el){ countObs.observe(el); });
+
+  // --- Hero image smooth load ---
+  var hbg = document.querySelector('.hbg');
+  if(hbg){
+    hbg.style.transition = 'filter 1.2s ease, transform 6s ease';
+    setTimeout(function(){ hbg.style.transform = 'scale(1.04)'; }, 100);
+  }
+
+  // --- Gallery hover parallax (subtle) ---
+  document.querySelectorAll('.gi').forEach(function(gi){
+    gi.addEventListener('mousemove', function(e){
+      var r = gi.getBoundingClientRect();
+      var x = (e.clientX - r.left) / r.width  - 0.5;
+      var y = (e.clientY - r.top)  / r.height - 0.5;
+      gi.querySelector('img').style.transform =
+        'scale(1.07) translate('+(x*8)+'px,'+(y*8)+'px)';
+    });
+    gi.addEventListener('mouseleave', function(){
+      gi.querySelector('img').style.transform = '';
+    });
+  });
+
+})();
+
+// ── Contact form: mailto handler ─────────────────────────────────────────────
+function sendKForm(e) {
+  e.preventDefault();
+  var form = document.getElementById('kForm');
+  var vn   = (form.vorname.value   || '').trim();
+  var nn   = (form.nachname.value  || '').trim();
+  var em   = (form.email.value     || '').trim();
+  var ph   = (form.telefon.value   || '').trim();
+  var inn  = (form.interesse.value || '').trim();
+  var msg  = (form.nachricht.value || '').trim();
+
+  if(!vn || !em){
+    alert('Bitte Vorname und E-Mail angeben.');
+    return;
+  }
+
+  var body = [
+    'Name: '      + vn + ' ' + nn,
+    'E-Mail: '    + em,
+    'Telefon: '   + (ph  || '—'),
+    'Interesse: ' + (inn || '—'),
+    '',
+    'Nachricht:',
+    msg || '—'
+  ].join('\n');
+
+  var subject = 'Probetraining Anfrage — HITness Performance';
+  var href    = 'mailto:info@hitness-performance.de'
+              + '?subject=' + encodeURIComponent(subject)
+              + '&body='    + encodeURIComponent(body);
+
+  window.location.href = href;
+
+  // Visual feedback
+  var btn = document.getElementById('kBtn');
+  btn.textContent = 'E-Mail geöffnet ✓';
+  btn.disabled    = true;
+  btn.style.background   = '#15803d';
+  btn.style.borderColor  = '#15803d';
+}
+// Failsafe: reveal all [rv] elements after 400ms regardless of IntersectionObserver
+window.addEventListener('load', function(){
+  setTimeout(function(){
+    document.querySelectorAll('[rv]').forEach(function(el){
+      el.classList.add('on');
+    });
+  }, 400);
+});
+
+// ── DSGVO Cookie Consent ──────────────────────────────────────
+(function(){
+  var CONSENT_KEY = 'hp_cookie_consent';
+  var banner = document.getElementById('cookie-banner');
+  var stored = localStorage.getItem(CONSENT_KEY);
+
+  if(!stored){
+    // Show banner after short delay
+    setTimeout(function(){ banner.classList.remove('hidden'); }, 800);
+  } else if(stored === 'accepted'){
+    loadMaps();
+  }
+
+  window.cookieAccept = function(){
+    localStorage.setItem(CONSENT_KEY, 'accepted');
+    banner.classList.add('hidden');
+    loadMaps();
+  };
+  window.cookieDecline = function(){
+    localStorage.setItem(CONSENT_KEY, 'declined');
+    banner.classList.add('hidden');
+  };
+
+  function loadMaps(){
+    var placeholder = document.getElementById('maps-placeholder');
+    if(!placeholder) return;
+    var iframe = document.createElement('iframe');
+    iframe.src = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2594.1!2d8.6913!3d49.4071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4797c1083a40c1a1%3A0x7e0a60ddf0e9aed6!2sHebel%C3%9Fe+14%2C+69115+Heidelberg!5e0!3m2!1sde!2sde!4v1719744000000!5m2!1sde!2sde";
+    iframe.setAttribute('allowfullscreen','');
+    iframe.setAttribute('loading','lazy');
+    iframe.setAttribute('referrerpolicy','no-referrer-when-downgrade');
+    iframe.setAttribute('title','HITness Performance Heidelberg');
+    iframe.style.cssText = 'display:block;width:100%;height:420px;border:0;filter:grayscale(1) invert(0.92) contrast(0.88) brightness(0.85) hue-rotate(185deg)';
+    placeholder.replaceWith(iframe);
+  }
+  window.loadMaps = loadMaps;
+})();
