@@ -428,11 +428,7 @@ footer{background:#030303;padding:80px 0 40px;border-top:1px solid var(--g3)}
 .maps-wrap{width:100%;margin-top:0;overflow:hidden;border-top:1px solid rgba(255,255,255,.06)}
 .maps-wrap iframe{display:block;width:100%;height:420px;border:0;filter:grayscale(1) invert(0.92) contrast(0.88) brightness(0.85) hue-rotate(185deg)}
 .maps-wrap iframe:hover{filter:grayscale(0.4) brightness(0.9)}
-.maps-label{display:flex;align-items:center;justify-content:space-between;padding:22px 56px;background:#0a0a0a;border-top:1px solid rgba(255,255,255,.05)}
-.maps-label a{font:600 12px/1 var(--B);letter-spacing:.14em;text-transform:uppercase;color:var(--r);transition:opacity .2s}
-.maps-label a:hover{opacity:.7}
-.maps-addr{font:300 13px/1 var(--B);color:rgba(255,255,255,.45)}
-@media(max-width:720px){.maps-wrap iframe{height:300px}.maps-label{padding:18px 24px;flex-direction:column;gap:12px;text-align:center}}
+@media(max-width:720px){.maps-wrap iframe{height:300px}}
 
 
 /* ── INSTAGRAM STRIP ── */
@@ -1076,3 +1072,76 @@ html.menue-offen{scrollbar-gutter:stable}
   .tk .tkw,.tk.auf .tkw,.tkb span{transition:none}
   .tk.tcd:active,.tk.tbig:active{transform:none}
 }
+
+/* Vertraut von: Namen in der grossen Schrift der Seite, Antippen fuehrt zur Bewertung */
+.vtr{background:var(--k2);padding:52px 0 56px;overflow:hidden}
+.vtr .ey{margin-bottom:26px}
+.vtl{list-style:none;display:grid;grid-template-columns:repeat(5,1fr)}
+.vtp{position:relative;display:flex;flex-direction:column;gap:8px;height:100%;padding:22px 16px 4px 0;border-top:1px solid rgba(255,255,255,.14);transition:transform .16s cubic-bezier(.23,1,.32,1)}
+.vtp::before{content:"";position:absolute;top:-1px;left:0;width:100%;height:2px;background:var(--r);transform:scaleX(.16);transform-origin:left;transition:transform .3s cubic-bezier(.23,1,.32,1)}
+.vtn{font-family:var(--D);font-size:clamp(2rem,2.9vw,2.7rem);line-height:.95;letter-spacing:.04em;color:#fff;white-space:nowrap}
+.vto{font-size:12.5px;line-height:1.45;color:rgba(255,255,255,.72)}
+.vto::after{content:"\2192";display:inline-block;margin-left:7px;color:rgba(255,255,255,.72);transition:transform .2s cubic-bezier(.23,1,.32,1)}
+.vtp:active{transform:scale(.98)}
+.vtp:focus-visible{outline:2px solid var(--r);outline-offset:4px}
+@media(hover:hover) and (pointer:fine){.vtl .vtp:hover::before{transform:none}.vtp:hover .vto::after{transform:translateX(4px)}}
+@media(max-width:1060px){.vtn{font-size:1.55rem}.vto{font-size:12px}.vtp{padding-right:12px}}
+.vtb,.vtw{display:contents}.vtl.vtk{display:none}
+@media(min-width:1061px){
+  .vtr{padding:44px 0 48px}.vtr .wrap{max-width:none}.vtr .ey{font-size:13px}
+  .vtp{padding-top:26px;gap:12px}.vtn{font-size:clamp(2.3rem,3.6vw,5.4rem)}.vto{font-size:clamp(12.5px,1.05vw,18px)}
+}
+@media(max-width:720px){
+  /* Laufband: langsam genug zum Lesen, haelt an, solange der Finger darauf liegt */
+  .vtr{padding:26px 0 28px}.vtr .ey{margin-bottom:14px}
+  .vtb{display:block;overflow:hidden;margin:0 -24px;-webkit-mask-image:linear-gradient(to right,transparent,#000 24px,#000 calc(100% - 24px),transparent);mask-image:linear-gradient(to right,transparent,#000 24px,#000 calc(100% - 24px),transparent)}
+  .vtw{display:flex;width:max-content;animation:lauf var(--lauf,56s) linear infinite}
+  .vtb:active .vtw,.vtb:has(:focus-visible) .vtw{animation-play-state:paused}
+  .vtl,.vtl.vtk{display:flex;flex-shrink:0}
+  .vtp{flex-direction:row;align-items:baseline;gap:11px;padding:4px 26px;border:none;height:auto;white-space:nowrap}
+  .vtp::before{top:50%;left:-4px;width:7px;height:7px;margin-top:-4px;transform:none}
+  .vtn{font-size:2.7rem;line-height:1.05}.vto{font-size:13px}.vto::after{display:none}
+}
+@keyframes lauf{to{transform:translateX(-50%)}}
+@media(max-width:720px) and (prefers-reduced-motion:reduce){.vtw{animation:none}.vtb{overflow-x:auto}.vtl.vtk{display:none}}
+[id^="ref-"]{scroll-margin-top:110px}
+.ziel{animation:ziel 1.8s ease .5s backwards}
+@keyframes ziel{0%,60%{box-shadow:inset 0 0 0 2px var(--r)}100%{box-shadow:inset 0 0 0 2px transparent}}
+@media(prefers-reduced-motion:reduce){.vtp,.vtp::before,.vto::after{transition:none}.vtp:active{transform:none}}
+
+/* Lesbarkeit: kleine graue Schrift heller und etwas groesser */
+.hkick{color:rgba(255,255,255,.72)}.hsub{color:rgba(255,255,255,.78)}
+.hsl{font-size:11px;letter-spacing:.16em;color:rgba(255,255,255,.72)}.sarr{color:rgba(255,255,255,.6)}
+.adsc{color:rgba(255,255,255,.78)}
+.mp,.pks{color:#B4B4B4}.pkd{color:rgba(255,255,255,.74)}.pkm,.jbrl,.kfs,.igs,.tbro{color:#ABABAB}
+.kwey{color:rgba(255,255,255,.95)}.kwrl,.kwtxt .ql li{color:#fff}
+.tcr{color:#666}.tdk .tcr{color:rgba(255,255,255,.65)}
+.fg label{font-size:11px;letter-spacing:.14em;color:rgba(255,255,255,.75)}
+.ko2-note{font-size:12px;color:rgba(255,255,255,.65)}
+.fg ::placeholder{color:rgba(255,255,255,.5)}
+.ko2-lbl,.ko2-hlbl{color:rgba(255,255,255,.72)}.ko2-hrow[style]{color:rgba(255,255,255,.65)!important}.maps-consent p,.legal-back{color:rgba(255,255,255,.7)}
+@media(max-width:720px){.hkick{font-size:10px;letter-spacing:.12em}.pkc{font-size:9.5px;letter-spacing:.12em}.pkl2{gap:10px}.pkm{font-size:10.5px}.tcr,.tbro{font-size:11.5px}.tcq{font-size:13.5px}.pl{font-size:10px}}
+
+/* Angebot: vier gleich grosse Karten, ohne schwarze Leerflaeche darunter */
+#ang{padding-bottom:0}
+.vtr{background:var(--k)}
+@media(min-width:1061px){.agr{grid-template-columns:repeat(4,1fr)}.atit{min-height:2.1em}}
+@media(min-width:1061px) and (hover:hover) and (pointer:fine){
+  .ac{transition:transform .35s cubic-bezier(.23,1,.32,1),box-shadow .35s cubic-bezier(.23,1,.32,1)}
+  .ac:first-child{transform-origin:left center}.ac:last-child{transform-origin:right center}
+  .ac:hover{transform:scale(1.045);z-index:2;box-shadow:0 18px 50px rgba(0,0,0,.65)}
+  .atit{transition:min-height .45s cubic-bezier(.23,1,.32,1)}.ac:hover .atit{min-height:1.05em}
+  .ac:hover .adsc{max-height:130px}
+}
+@media(prefers-reduced-motion:reduce){.ac,.ac img{transition:none}.ac:hover,.ac:hover img{transform:none}}
+/* Karte und Instagram: weniger Leerraum dazwischen */
+#ig{padding:52px 0 64px}
+@media(max-width:900px){#ig{padding:40px 0 48px}}
+
+/* Angebot: Fotos laufen oben und unten weich ins Schwarz aus */
+.ac::before{content:"";position:absolute;inset:-1px;z-index:1;pointer-events:none}
+.ab,.aarr{z-index:2}.ab{background:none}
+.ac::before{background:linear-gradient(to top,rgba(8,8,8,.92) 0%,rgba(8,8,8,.55) 45%,rgba(8,8,8,0) 85%)}
+@media(min-width:1061px){.ac::before{background:linear-gradient(to bottom,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 18px,rgba(8,8,8,0.84) 37.5px,rgba(8,8,8,0.68) 57px,rgba(8,8,8,0.5) 75px,rgba(8,8,8,0.32) 93px,rgba(8,8,8,0.16) 112.5px,rgba(8,8,8,0.04) 132px,rgba(8,8,8,0) 150px),linear-gradient(to top,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 20.4px,rgba(8,8,8,0.84) 42.5px,rgba(8,8,8,0.68) 64.6px,rgba(8,8,8,0.5) 85px,rgba(8,8,8,0.32) 105.4px,rgba(8,8,8,0.16) 127.5px,rgba(8,8,8,0.04) 149.6px,rgba(8,8,8,0) 170px),linear-gradient(to top,rgba(8,8,8,.8) 0%,rgba(8,8,8,.1) 55%,rgba(8,8,8,0) 100%)}}
+@media(min-width:721px) and (max-width:1060px){.ac:nth-child(-n+2)::before{background:linear-gradient(to bottom,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 12px,rgba(8,8,8,0.84) 25px,rgba(8,8,8,0.68) 38px,rgba(8,8,8,0.5) 50px,rgba(8,8,8,0.32) 62px,rgba(8,8,8,0.16) 75px,rgba(8,8,8,0.04) 88px,rgba(8,8,8,0) 100px),linear-gradient(to top,rgba(8,8,8,.92) 0%,rgba(8,8,8,.55) 45%,rgba(8,8,8,0) 85%)}.ac:nth-child(n+3)::before{background:linear-gradient(to top,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 10.8px,rgba(8,8,8,0.84) 22.5px,rgba(8,8,8,0.68) 34.2px,rgba(8,8,8,0.5) 45px,rgba(8,8,8,0.32) 55.8px,rgba(8,8,8,0.16) 67.5px,rgba(8,8,8,0.04) 79.2px,rgba(8,8,8,0) 90px),linear-gradient(to top,rgba(8,8,8,.92) 0%,rgba(8,8,8,.55) 45%,rgba(8,8,8,0) 85%)}}
+@media(max-width:720px){.ac:first-child::before{background:linear-gradient(to bottom,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 10.8px,rgba(8,8,8,0.84) 22.5px,rgba(8,8,8,0.68) 34.2px,rgba(8,8,8,0.5) 45px,rgba(8,8,8,0.32) 55.8px,rgba(8,8,8,0.16) 67.5px,rgba(8,8,8,0.04) 79.2px,rgba(8,8,8,0) 90px),linear-gradient(to top,rgba(8,8,8,.92) 0%,rgba(8,8,8,.55) 45%,rgba(8,8,8,0) 85%)}.ac:last-child::before{background:linear-gradient(to top,rgba(8,8,8,1) 0px,rgba(8,8,8,0.96) 9.6px,rgba(8,8,8,0.84) 20px,rgba(8,8,8,0.68) 30.4px,rgba(8,8,8,0.5) 40px,rgba(8,8,8,0.32) 49.6px,rgba(8,8,8,0.16) 60px,rgba(8,8,8,0.04) 70.4px,rgba(8,8,8,0) 80px),linear-gradient(to top,rgba(8,8,8,.92) 0%,rgba(8,8,8,.55) 45%,rgba(8,8,8,0) 85%)}}
