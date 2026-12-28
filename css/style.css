@@ -1281,3 +1281,9 @@ html.menue-offen{scrollbar-gutter:stable}
 }
 #tes{scroll-margin-top:67px}
 @media(max-width:720px){#tes{scroll-margin-top:36px}}
+
+/* Weiche Uebergaenge: Foto "Naechstes Level" -> Kontakt, Instagram -> roter Footer. Text und Logo stehen auf voller Farbe */
+#ctb::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:clamp(150px,48%,320px);z-index:1;pointer-events:none;background:linear-gradient(to bottom,rgba(8,8,8,0) 0%,rgba(8,8,8,.12) 20%,rgba(8,8,8,.38) 42%,rgba(8,8,8,.7) 65%,rgba(8,8,8,.92) 85%,#080808 100%)}
+footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-gradient(to bottom,#080808 0%,#25080a 10%,#550913 25%,#7d0b1b 40%,#9c0d23 55%,#b30e29 70%,#c2102d 85%,#C8102E 100%) 0 0/100% var(--vl) no-repeat var(--r)}
+#ig{border-bottom:0;padding-bottom:28px}
+@media(max-width:720px){footer{padding-top:calc(var(--vl) + 6px)}}
