@@ -55,19 +55,19 @@ window.closeLegal = closeLegal;
   // --- Hamburger ---
   var hB = document.getElementById('hB');
   var mV = document.getElementById('mV');
-  var mX = document.getElementById('mX');
   function menue(auf){
     mV.classList.toggle('open', auf);
     document.documentElement.classList.toggle('menue-offen', auf);
     hB.setAttribute('aria-expanded', auf);
-    (auf ? mX : hB).focus({preventScroll:true});
+    hB.setAttribute('aria-label', auf ? 'Menü schließen' : 'Menü öffnen');
+    hB.focus({preventScroll:true});
   }
   hB.setAttribute('aria-label', 'Menü öffnen');
-  mX.setAttribute('aria-label', 'Menü schließen');
-  hB.addEventListener('click', function(){ menue(true); });
+  hB.setAttribute('aria-expanded', 'false');
+  hB.addEventListener('click', function(){ menue(!mV.classList.contains('open')); });
+  document.querySelector('.nl').addEventListener('click', function(){ if(mV.classList.contains('open')) menue(false); });
   document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mV.classList.contains('open')) menue(false); });
   window.matchMedia('(min-width:1061px)').addEventListener('change', function(e){ if(e.matches && mV.classList.contains('open')) menue(false); });
-  mX.addEventListener('click', function(){ menue(false); });
   window.cM = function(){ menue(false); };
 
   // --- Reveal on scroll ---
@@ -232,4 +232,20 @@ document.querySelectorAll('details.pk').forEach(function(d){
     if(d.classList.contains('zu')){ d.open = false; d.classList.remove('zu'); }
     d.style.height = d.style.transition = '';
   });
+});
+
+// Bewertungen am Handy: kompakte Karte, Antippen klappt den Text auf (Aussehen steht im CSS)
+document.querySelectorAll('#tes .tcd, #tes .tbig').forEach(function(k, i){
+  var text = k.querySelector('.tcq, .tbq'), name = k.querySelector('.tcn, .tbn');
+  if(!text || !name) return;
+  var aussen = document.createElement('div'), innen = document.createElement('div'), b = document.createElement('button');
+  aussen.className = 'tkw'; innen.className = 'tki'; aussen.id = 'stimme-' + (i + 1);
+  text.replaceWith(aussen); aussen.appendChild(innen); innen.appendChild(text);
+  b.type = 'button'; b.className = 'tkb'; b.innerHTML = '<span aria-hidden="true">+</span>';
+  b.setAttribute('aria-label', 'Bewertung von ' + name.textContent.trim());
+  b.setAttribute('aria-controls', aussen.id);
+  b.setAttribute('aria-expanded', 'false');
+  b.addEventListener('click', function(){ b.setAttribute('aria-expanded', k.classList.toggle('auf')); });
+  k.insertBefore(b, k.firstChild);
+  k.classList.add('tk');
 });
