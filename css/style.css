@@ -1027,3 +1027,7 @@ details.pk.zu .pkp{transform:none;border-color:rgba(255,255,255,.14);color:rgba(
 .ko2-badge,.ko2-dot{background:var(--r)}
 @media(min-width:901px){.ko2-overlay{background:linear-gradient(to top,rgba(8,8,8,.96) 0%,rgba(8,8,8,.84) 58%,rgba(8,8,8,.15) 88%)}}
 @media(max-width:900px){.ko2-overlay{background:linear-gradient(to top,rgba(8,8,8,.96) 0%,rgba(8,8,8,.84) 62%,rgba(8,8,8,.66) 82%,rgba(8,8,8,.3) 100%)}}
+/* Handymenue: Platz fuer Galerie und Instagram */
+.mob{gap:clamp(.9rem,3.2vh,2rem)!important}
+.mob a{line-height:1.05;font-size:clamp(1.9rem,6.4vh,3.5rem)}
+@media(max-width:720px){.mob a{font-size:clamp(1.9rem,5.6vh,2.8rem)}}
