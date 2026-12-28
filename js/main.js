@@ -56,9 +56,19 @@ window.closeLegal = closeLegal;
   var hB = document.getElementById('hB');
   var mV = document.getElementById('mV');
   var mX = document.getElementById('mX');
-  hB.addEventListener('click', function(){ mV.classList.add('open'); });
-  mX.addEventListener('click', function(){ mV.classList.remove('open'); });
-  window.cM = function(){ mV.classList.remove('open'); };
+  function menue(auf){
+    mV.classList.toggle('open', auf);
+    document.documentElement.classList.toggle('menue-offen', auf);
+    hB.setAttribute('aria-expanded', auf);
+    (auf ? mX : hB).focus({preventScroll:true});
+  }
+  hB.setAttribute('aria-label', 'Menü öffnen');
+  mX.setAttribute('aria-label', 'Menü schließen');
+  hB.addEventListener('click', function(){ menue(true); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape' && mV.classList.contains('open')) menue(false); });
+  window.matchMedia('(min-width:1061px)').addEventListener('change', function(e){ if(e.matches && mV.classList.contains('open')) menue(false); });
+  mX.addEventListener('click', function(){ menue(false); });
+  window.cM = function(){ menue(false); };
 
   // --- Reveal on scroll ---
   var rvEls = document.querySelectorAll('[rv]');
@@ -155,15 +165,6 @@ function sendKForm(e) {
   btn.style.background   = '#15803d';
   btn.style.borderColor  = '#15803d';
 }
-// Failsafe: reveal all [rv] elements after 400ms regardless of IntersectionObserver
-window.addEventListener('load', function(){
-  setTimeout(function(){
-    document.querySelectorAll('[rv]').forEach(function(el){
-      el.classList.add('on');
-    });
-  }, 400);
-});
-
 // Adresse: auf iPhone/iPad Apple Karten oeffnen, sonst Google Maps
 (function(){
   var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
@@ -210,3 +211,25 @@ window.addEventListener('load', function(){
   }
   window.loadMaps = loadMaps;
 })();
+
+// Pakete: sanftes Auf- und Zuklappen (laesst sich mittendrin umkehren)
+document.querySelectorAll('details.pk').forEach(function(d){
+  var sum = d.querySelector('summary');
+  sum.addEventListener('click', function(e){
+    if(matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    e.preventDefault();
+    var von = d.offsetHeight, zu = d.open && !d.classList.contains('zu');
+    d.style.transition = 'none'; d.style.height = 'auto';
+    if(!zu) d.open = true;
+    d.classList.toggle('zu', zu);
+    var nach = zu ? sum.offsetHeight + 2 : d.offsetHeight;
+    d.style.height = von + 'px'; d.offsetHeight;
+    d.style.transition = 'height .25s cubic-bezier(.23,1,.32,1), border-color .3s';
+    d.style.height = nach + 'px';
+  });
+  d.addEventListener('transitionend', function(e){
+    if(e.target !== d || e.propertyName !== 'height') return;
+    if(d.classList.contains('zu')){ d.open = false; d.classList.remove('zu'); }
+    d.style.height = d.style.transition = '';
+  });
+});
