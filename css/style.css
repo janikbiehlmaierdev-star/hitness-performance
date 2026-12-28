@@ -1023,3 +1023,7 @@ details.pk.zu .pkp{transform:none;border-color:rgba(255,255,255,.14);color:rgba(
   .dkimg,.kwimg{min-height:42vw}
   .dkimg img,.kwimg img{position:absolute;inset:0}
 }
+/* Kontakt: rote Marke und Punkte, Schrift gut lesbar vor dem Foto */
+.ko2-badge,.ko2-dot{background:var(--r)}
+@media(min-width:901px){.ko2-overlay{background:linear-gradient(to top,rgba(8,8,8,.96) 0%,rgba(8,8,8,.84) 58%,rgba(8,8,8,.15) 88%)}}
+@media(max-width:900px){.ko2-overlay{background:linear-gradient(to top,rgba(8,8,8,.96) 0%,rgba(8,8,8,.84) 62%,rgba(8,8,8,.66) 82%,rgba(8,8,8,.3) 100%)}}
