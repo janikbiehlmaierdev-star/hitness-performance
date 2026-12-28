@@ -195,6 +195,7 @@ function sendKForm(e) {
   window.cookieDecline = function(){
     localStorage.setItem(CONSENT_KEY, 'declined');
     banner.classList.add('hidden');
+    if(!document.getElementById('maps-placeholder')) location.reload();  // Karte wieder entfernen
   };
 
   function loadMaps(){
@@ -210,6 +211,7 @@ function sendKForm(e) {
     placeholder.replaceWith(iframe);
   }
   window.loadMaps = loadMaps;
+  window.cookieEinstellungen = function(){ banner.classList.remove('hidden'); banner.querySelector('.cb-decline').focus({preventScroll:true}); };
 })();
 
 // Pakete: sanftes Auf- und Zuklappen (laesst sich mittendrin umkehren)
