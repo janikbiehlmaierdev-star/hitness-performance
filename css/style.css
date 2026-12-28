@@ -252,7 +252,6 @@ details.pk[open] .pkp{border-color:var(--r);color:var(--r);transform:rotate(45de
 
 /* FOOTER */
 footer{background:#030303;padding:80px 0 40px;border-top:1px solid var(--g3)}
-.ftg{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:56px;margin-bottom:60px}
 .flo{display:block;margin-bottom:18px}
 .flo img{height:48px;width:auto;opacity:0.9}
 .fta{font-size:13px;font-weight:300;color:rgba(255,255,255,.6);line-height:1.7}
@@ -277,7 +276,6 @@ footer{background:#030303;padding:80px 0 40px;border-top:1px solid var(--g3)}
   .agr{grid-template-columns:1fr 1fr;grid-template-rows:auto}.ac{min-height:340px}
   .tbr,.tgr{grid-template-columns:1fr}
   .kol{grid-template-columns:1fr;gap:60px}
-  .ftg{grid-template-columns:1fr 1fr}
   .mg{grid-template-columns:1fr}
 }
 @media(max-width:720px){
@@ -285,7 +283,6 @@ footer{background:#030303;padding:80px 0 40px;border-top:1px solid var(--g3)}
   .nm{display:none}.ham{display:flex}
   .agr{grid-template-columns:1fr}.ac{min-height:280px}
   .tdk{display:none}
-  .ftg{grid-template-columns:1fr}
   .fgr{grid-template-columns:1fr}
   .kfm{padding:32px 28px}
 }
@@ -886,3 +883,22 @@ footer .flo{margin-bottom:28px}
 footer .flo img{width:230px;height:auto}
 @media(min-width:721px){footer .ftb{padding-right:64px}}
 @media(max-width:720px){footer .flo img{width:200px}}
+
+/* Pakete: Label "Beliebtestes Paket" kompakt neben dem Namen, am Handy darunter */
+.pkn{white-space:nowrap}
+span.ftg{display:inline-block;margin-left:0;padding:6px 10px;line-height:1;white-space:nowrap}
+@media(max-width:560px){.pks2 .pkl2:has(.ftg){flex-wrap:wrap;row-gap:8px}.pkl2 .ftg{order:3}}
+
+/* Footer: Schrift wie im Rest der Seite (Grossbuchstaben, gesperrt), weiss */
+footer .fta,footer .ftu a,footer .ftu li,footer .ftc,.ftlegal button{font-family:var(--B);font-weight:500;letter-spacing:.12em;text-transform:uppercase;color:#fff}
+footer .fta,footer .ftu a,footer .ftu li{font-size:12px}
+footer .fta{line-height:1.9}
+footer .ftu li{line-height:1.5}
+footer .ftu a,footer .ftu li{white-space:nowrap}
+footer .fth{font-size:11px;letter-spacing:.22em}
+footer .ftc,.ftlegal button{font-size:10.5px}
+.ftgrid{grid-template-columns:1.5fr .8fr auto auto;gap:48px}
+@media(max-width:1180px){.ftgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){.ftgrid{grid-template-columns:1fr;gap:36px}footer .ftc{line-height:1.8}}
+footer .fta{white-space:nowrap}
+@media(max-width:360px){footer .fta{letter-spacing:.06em}}
