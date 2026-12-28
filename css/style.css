@@ -1249,3 +1249,35 @@ html.menue-offen{scrollbar-gutter:stable}
   .ac:first-child::after{left:-1px;background:linear-gradient(to right,#080808 0,rgba(8,8,8,.84) 25%,rgba(8,8,8,.5) 50%,rgba(8,8,8,.16) 75%,transparent)}
   .ac:last-child::after{right:-1px;background:linear-gradient(to left,#080808 0,rgba(8,8,8,.84) 25%,rgba(8,8,8,.5) 50%,rgba(8,8,8,.16) 75%,transparent)}
 }
+
+/* Bewertungen: Kacheln fuellen den ganzen Bereich. Computer und Tablet: Wand mit roter Ueberschrift, Handy: Balken von Rand zu Rand */
+#tes{container-type:inline-size;padding-bottom:0}
+#tes .wrap{max-width:none;padding:0;--rand:48px}
+#tes .titr{padding:0 var(--rand)}
+.tcd{border-width:0}
+.tcd:hover{transform:none;box-shadow:inset 0 3px 0 var(--r)}
+@media(min-width:721px){
+  #tes{padding:0}
+  #tes .wrap{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:3px}
+  #tes .tbr,#tes .tgr,#tes .tgr3{display:contents}
+  #tes .titr{grid-column:span 2;margin:0;padding:104px 40px 48px var(--rand);background:var(--r);display:flex;flex-direction:column;justify-content:flex-end;align-items:flex-start}
+  #tes .titr h2{color:#fff!important;font-size:clamp(3.4rem,6vw,8rem)!important}
+  #tes .titr .ey{color:#fff}#tes .titr .ey::before{background:#fff}
+  #ref-zipser{grid-column:span 2;padding:48px}#ref-zipser .tbq{font-size:1.35rem;line-height:1.6;max-width:640px}
+  #ref-zoeller{padding:36px 30px;min-height:0}#ref-zoeller .tbq{font-size:1rem}#ref-zoeller .tbm{font-size:7rem}
+  .tcd{padding:36px 30px}
+}
+@media(min-width:1061px){
+  #tes .wrap{--rand:max(48px,calc(50cqw - 592px));grid-template-columns:repeat(4,minmax(0,1fr));grid-auto-rows:minmax(330px,auto)}
+  #ref-zipser{padding:56px 48px}
+}
+@media(min-width:1800px){#tes .wrap{--rand:max(80px,calc(50cqw - 920px))}}
+@media(max-width:720px){
+  #tes .wrap{--rand:24px}
+  #tes .tk.tcd,#tes .tk.tbig{padding:18px 24px}
+  #tes .tk.tcd:hover{box-shadow:none}
+  #tes .tk.tcd:active,#tes .tk.tbig:active{transform:none;background:#EFECE6}
+  #tes .tk.tbig:active,#tes .tk.tdk:active{background:#1C1C1C}
+}
+#tes{scroll-margin-top:67px}
+@media(max-width:720px){#tes{scroll-margin-top:36px}}
