@@ -1318,3 +1318,8 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
 /* Menue markiert den aktuellen Bereich */
 @media(min-width:1061px){.nm a:not(.nc){position:relative}.nm a:not(.nc)::after{content:"";position:absolute;left:0;right:.14em;bottom:-8px;height:2px;background:var(--r);transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.23,1,.32,1)}.nm a.hier{color:#fff}.nm a.hier::after{transform:none}}
 @media(prefers-reduced-motion:reduce){.nm a:not(.nc)::after{transition:none}}
+
+/* Die Methode baut sich Schritt fuer Schritt auf */
+@media(prefers-reduced-motion:no-preference){.js .mg .mln{transform:scaleX(0);transform-origin:left;transition:transform .6s cubic-bezier(.23,1,.32,1)}.js .mg .mt,.js .mg .mp{opacity:0;transform:translateY(14px);transition:opacity .5s cubic-bezier(.23,1,.32,1),transform .5s cubic-bezier(.23,1,.32,1)}
+.js .mc.da .mln,.js .mc.da .mt,.js .mc.da .mp{opacity:1;transform:none}.mc .mt{transition-delay:.08s!important}.mc .mp{transition-delay:.14s!important}}
+@media(prefers-reduced-motion:no-preference) and (min-width:1061px){.mc:nth-child(2){--n:.14s}.mc:nth-child(3){--n:.28s}.mc .mln{transition-delay:var(--n,0s)!important}.mc .mt{transition-delay:calc(var(--n,0s) + .08s)!important}.mc .mp{transition-delay:calc(var(--n,0s) + .14s)!important}}
