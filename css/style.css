@@ -1314,3 +1314,7 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
 
 /* Pakete am Tablet: Text und Knopf neben der Ueberschrift */
 @media(min-width:721px) and (max-width:1060px){.pkst{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:56px;align-items:start}.pkst .pkh{grid-row:1/3;margin:0;white-space:nowrap}.pkst .pks{max-width:none;margin-bottom:24px}.pkst .br{justify-self:start}}
+
+/* Menue markiert den aktuellen Bereich */
+@media(min-width:1061px){.nm a:not(.nc){position:relative}.nm a:not(.nc)::after{content:"";position:absolute;left:0;right:.14em;bottom:-8px;height:2px;background:var(--r);transform:scaleX(0);transform-origin:left;transition:transform .25s cubic-bezier(.23,1,.32,1)}.nm a.hier{color:#fff}.nm a.hier::after{transform:none}}
+@media(prefers-reduced-motion:reduce){.nm a:not(.nc)::after{transition:none}}
