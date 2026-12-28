@@ -439,15 +439,19 @@ footer{background:#030303;padding:80px 0 40px;border-top:1px solid var(--g3)}
 
 
 /* ── INSTAGRAM STRIP ── */
-#ig{background:#0a0a0a;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05)}
-.igw{max-width:1200px;margin:0 auto;padding:36px 56px;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap}
-.iginfo{display:flex;align-items:center;gap:20px}
-.igicon{width:44px;height:44px;background:linear-gradient(135deg,#f09433,#e6683c 25%,#dc2743 50%,#cc2366 75%,#bc1888);border-radius:12px;display:flex;align-items:center;justify-content:center;flex-shrink:0}
-.igtext .igh{font:700 1rem/1 var(--B);color:#fff;margin-bottom:5px}
-.igtext .igs{font:300 13px/1 var(--B);color:rgba(255,255,255,.45)}
-.igbtn{font:600 12px/1 var(--B);letter-spacing:.14em;text-transform:uppercase;color:#fff;background:linear-gradient(135deg,#833ab4,#fd1d1d,#fcb045);padding:11px 24px;border-radius:4px;white-space:nowrap;transition:opacity .2s}
-.igbtn:hover{opacity:.85}
-@media(max-width:640px){.igw{padding:28px 24px;justify-content:center;text-align:center}.iginfo{flex-direction:column}.igbtn{width:100%;text-align:center}}
+#ig{background:#080808;border-top:1px solid rgba(255,255,255,.05);border-bottom:1px solid rgba(255,255,255,.05);padding:96px 0}
+.igw{display:flex;align-items:flex-end;justify-content:space-between;gap:40px}
+.igtext{display:grid;grid-template-columns:auto 1fr;grid-template-areas:"label label" "logo name" "logo sub";column-gap:28px;align-items:center}
+.igtext .ey{grid-area:label;margin-bottom:24px}
+.iglogo{grid-area:logo;width:112px;height:112px;background:var(--r);border:2px solid var(--r);color:#fff;display:flex;align-items:center;justify-content:center;transition:background .25s,color .25s}
+.iglogo svg{width:60px;height:60px}
+.iglogo:hover{background:transparent;color:var(--r)}
+.igh{grid-area:name;align-self:end;font-family:var(--D);font-weight:400;font-size:clamp(3rem,5vw,5.5rem);letter-spacing:.04em;color:#fff;line-height:.9;margin-bottom:12px}
+.igs{grid-area:sub;align-self:start;font-size:14px;font-weight:300;line-height:1.6;color:var(--g)}
+.igbtn{gap:12px;white-space:nowrap;flex-shrink:0;transition:background .25s,border-color .25s}
+.igbtn:hover{background:var(--r);border-color:var(--r)}
+@media(max-width:900px){#ig{padding:72px 0}.igw{flex-direction:column;align-items:flex-start;gap:32px}}
+@media(max-width:640px){.igtext{grid-template-areas:"label label" "logo name" "sub sub";column-gap:14px}.iglogo{width:76px;height:76px}.iglogo svg{width:42px;height:42px}.igh{align-self:center;margin:0;font-size:clamp(2.3rem,12vw,3rem)}.igs{margin-top:20px}.igbtn{width:100%;justify-content:center}}
 
 
 /* ── LEGAL SECTIONS (Impressum / Datenschutz) ── */
@@ -859,3 +863,26 @@ span.ftg {
   .ko2-info{ position:relative;width:100%; }
   .ko2-val a{ display:inline-block;padding:6px 0; }
 }
+
+/* Footer: komplett rot, ueber die volle Breite */
+footer{background:var(--r);border-top:none;padding:88px 0 36px}
+.ftgrid{display:grid;grid-template-columns:2fr 1fr 1.3fr 1.2fr;gap:56px;margin-bottom:64px}
+footer .fta,footer .ftu a,footer .ftu li{color:#fff;font-weight:400}
+footer .fth{color:#fff}
+footer .ftu a:hover{color:#fff;text-decoration:underline;text-underline-offset:4px}
+footer .ftb{border-top:1px solid rgba(255,255,255,.3);padding-top:28px}
+footer .ftc{color:#fff}
+.ftlegal{display:flex;gap:28px}
+.ftlegal button{background:none;border:none;color:#fff;font:400 12px/1 var(--B);padding:6px 0}
+.ftlegal button:hover{text-decoration:underline;text-underline-offset:4px}
+/* Pfeil nach oben: rot auf Schwarz, weiss auf Rot */
+#stt.on-red{background:#fff;color:var(--r)}
+#stt.on-red:hover{background:#111;color:#fff}
+@media(max-width:1060px){.ftgrid{grid-template-columns:1fr 1fr}}
+@media(max-width:720px){footer{padding:56px 0 28px}.ftgrid{grid-template-columns:1fr;gap:36px;margin-bottom:40px}footer .ftb{flex-direction:column;align-items:flex-start}}
+footer .flo,footer .flo img{filter:none;box-shadow:none;background-image:none;opacity:1}
+footer .flo::before,footer .flo::after{display:none}
+footer .flo{margin-bottom:28px}
+footer .flo img{width:230px;height:auto}
+@media(min-width:721px){footer .ftb{padding-right:64px}}
+@media(max-width:720px){footer .flo img{width:200px}}
