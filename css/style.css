@@ -1198,3 +1198,47 @@ html.menue-offen{scrollbar-gutter:stable}
   .hsc{display:flex;flex-direction:column;gap:32px;border-top:0;padding-top:0}
   .hsn{font-size:3.4rem}
 }
+
+/* Angebot: ganze Karte fuehrt zum Formular */
+.alk{position:absolute;inset:0;z-index:3}
+.alk:focus-visible{outline:3px solid #fff;outline-offset:-6px}
+.ac:active .aarr{transform:scale(.92)}
+#anfrage{scroll-margin-top:68px}
+#kIN.gewaehlt{animation:gewaehlt 2.6s ease-out .5s}
+@keyframes gewaehlt{0%,60%{border-color:var(--r)}}
+
+/* Kontakt: Foto und Formular gehen weich in den Hintergrund ueber */
+.ko2-grid{background:linear-gradient(to bottom,#080808 0,#0d0d0d 260px,#0d0d0d calc(100% - 200px),#080808 100%)}
+.ko2-form{background:none}
+.ko2-bild{position:absolute;inset:0}
+.ko2-bild img{position:absolute;inset:0}
+.ko2-bild{
+  --oben:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.04) 20px,rgba(0,0,0,.16) 48px,rgba(0,0,0,.36) 82px,rgba(0,0,0,.6) 120px,rgba(0,0,0,.82) 160px,rgba(0,0,0,.95) 200px,#000 240px);
+  --seite:linear-gradient(to left,transparent 0,rgba(0,0,0,.04) 3%,rgba(0,0,0,.16) 8%,rgba(0,0,0,.36) 14%,rgba(0,0,0,.6) 21%,rgba(0,0,0,.82) 28%,rgba(0,0,0,.95) 35%,#000 42%);
+  -webkit-mask-image:var(--oben),var(--seite);-webkit-mask-composite:source-in;mask-image:var(--oben),var(--seite);mask-composite:intersect}
+@media(max-width:900px){
+  .ko2-bild{
+    --oben:linear-gradient(to bottom,transparent 0,rgba(0,0,0,.16) 24px,rgba(0,0,0,.5) 64px,rgba(0,0,0,.84) 104px,#000 140px);
+    --seite:linear-gradient(to top,transparent 0,rgba(0,0,0,.5) 40px,#000 90px)}
+}
+
+/* Grosse und ultrabreite Bildschirme: alles auf einer gemeinsamen Linie links und rechts */
+@media(min-width:1800px){
+  .wrap,.vtr .wrap,.nw,.pzw{max-width:none;padding-left:max(80px,calc(50% - 920px));padding-right:max(80px,calc(50% - 920px))}
+  .hlft{padding-left:max(80px,calc(100% / 1.1 - 920px))}
+  .hrgt{padding-right:max(80px,calc(100% / .9 - 920px))}
+  .dktxt,.kwtxt{padding-left:max(80px,calc(100% - 920px))}
+  .ko2-info{padding-left:max(80px,calc(100% - 920px))}
+  .ko2-form{padding-right:max(80px,calc(100% - 920px))}
+  .agr{width:auto;margin:0 max(80px,calc(50% - 920px))}
+  .igw{align-items:center}
+  footer .ftb{padding-right:0}
+  .ftgrid{grid-template-columns:repeat(4,auto);justify-content:space-between}
+  .pzw{grid-template-columns:4px 1fr 300px}
+  .pztext{max-width:none;font-size:1.75rem;line-height:1.55}
+  .mbw,.sv-watermark{display:none}
+  .vtn{font-size:3.7rem}
+  .ac:first-child::after,.ac:last-child::after{content:"";position:absolute;top:0;bottom:0;width:130px;z-index:1;pointer-events:none}
+  .ac:first-child::after{left:-1px;background:linear-gradient(to right,#080808 0,rgba(8,8,8,.84) 25%,rgba(8,8,8,.5) 50%,rgba(8,8,8,.16) 75%,transparent)}
+  .ac:last-child::after{right:-1px;background:linear-gradient(to left,#080808 0,rgba(8,8,8,.84) 25%,rgba(8,8,8,.5) 50%,rgba(8,8,8,.16) 75%,transparent)}
+}
