@@ -1292,3 +1292,7 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
 .pzcta{white-space:nowrap}.pzt{display:none}
 @media(max-width:900px){.pzbar{grid-row:1/3}.pzcard{display:grid;grid-template-columns:auto 1fr;grid-column:2;justify-items:start;align-items:center;gap:6px 14px;text-align:left;border:0;background:none;padding:26px 0 0}.pzname{order:-1;margin:0;font-size:2rem}.pzbadge{margin:0;font-size:.85rem;padding:5px 10px 4px}.pzrole{grid-column:1/-1;margin:0;font-size:13px;color:rgba(255,255,255,.72)}.pzrole br{display:none}.pzt{display:inline}.pzcta{display:none}}
 @media(max-width:600px){.pzcard{grid-column:1}}
+
+/* Cookie-Hinweis: Knoepfe einzeilig, Ablehnen gut lesbar */
+.cb-decline{color:#fff;border-color:rgba(255,255,255,.45)}
+@media(max-width:720px){.cb-accept,.cb-decline{white-space:nowrap;padding-left:8px;padding-right:8px;letter-spacing:.06em;font-size:11px}.ftlegal{flex-wrap:wrap;gap:12px 28px}}
