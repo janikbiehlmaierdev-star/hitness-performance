@@ -165,7 +165,7 @@ window.addEventListener('load', function(){
     var placeholder = document.getElementById('maps-placeholder');
     if(!placeholder) return;
     var iframe = document.createElement('iframe');
-    iframe.src = "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2594.1!2d8.6913!3d49.4071!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4797c1083a40c1a1%3A0x7e0a60ddf0e9aed6!2sHebel%C3%9Fe+14%2C+69115+Heidelberg!5e0!3m2!1sde!2sde!4v1719744000000!5m2!1sde!2sde";
+    iframe.src = "https://www.google.com/maps?q=Hebelstra%C3%9Fe+14%2C+69115+Heidelberg&z=17&hl=de&output=embed";
     iframe.setAttribute('allowfullscreen','');
     iframe.setAttribute('loading','lazy');
     iframe.setAttribute('referrerpolicy','no-referrer-when-downgrade');
