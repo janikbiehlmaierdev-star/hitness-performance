@@ -138,6 +138,15 @@ window.addEventListener('load', function(){
   }, 400);
 });
 
+// Adresse: auf iPhone/iPad Apple Karten oeffnen, sonst Google Maps
+(function(){
+  var ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  if(!ios) return;
+  document.querySelectorAll('.js-maps').forEach(function(a){
+    a.href = 'https://maps.apple.com/?q=Hitness%20Center%20Heidelberg&address=Hebelstra%C3%9Fe%2014%2C%2069115%20Heidelberg%2C%20Deutschland';
+  });
+})();
+
 // ── DSGVO Cookie Consent ──────────────────────────────────────
 (function(){
   var CONSENT_KEY = 'hp_cookie_consent';
@@ -165,12 +174,12 @@ window.addEventListener('load', function(){
     var placeholder = document.getElementById('maps-placeholder');
     if(!placeholder) return;
     var iframe = document.createElement('iframe');
-    iframe.src = "https://www.google.com/maps?q=Hebelstra%C3%9Fe+14%2C+69115+Heidelberg&z=17&hl=de&output=embed";
+    iframe.src = "https://www.google.com/maps/embed?origin=mfe&pb=!1m3!2m1!1sHitness+Center+Heidelberg%2C+Hebelstra%C3%9Fe+14%2C+69115+Heidelberg!6i17!3m1!1sde!5m1!1sde";
     iframe.setAttribute('allowfullscreen','');
     iframe.setAttribute('loading','lazy');
     iframe.setAttribute('referrerpolicy','no-referrer-when-downgrade');
     iframe.setAttribute('title','HITness Performance Heidelberg');
-    iframe.style.cssText = 'display:block;width:100%;height:420px;border:0;filter:grayscale(1) invert(0.92) contrast(0.88) brightness(0.85) hue-rotate(185deg)';
+    iframe.style.cssText = 'display:block;width:100%;height:420px;border:0;filter:invert(0.92) hue-rotate(180deg) contrast(0.9)';
     placeholder.replaceWith(iframe);
   }
   window.loadMaps = loadMaps;
