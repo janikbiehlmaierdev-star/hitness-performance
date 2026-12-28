@@ -290,3 +290,26 @@ document.querySelectorAll('.alk').forEach(function(a){
     s.classList.add('gewaehlt');
   });
 });
+
+// Menue: zeigt an, in welchem Bereich man gerade ist
+(function(){
+  var links = [].slice.call(document.querySelectorAll('.nm a:not(.nc)'));
+  var ziele = links.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  var ende = document.getElementById('ko'), wartet = false;
+  function pruefen(){
+    wartet = false;
+    var linie = innerHeight * .4, i = -1, oben = -Infinity;
+    ziele.concat(ende).forEach(function(z, n){
+      var t = z.getBoundingClientRect().top;
+      if(t <= linie && t > oben){ oben = t; i = n; }
+    });
+    links.forEach(function(a, n){
+      a.classList.toggle('hier', n === i);
+      if(n === i) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current');
+    });
+  }
+  function anstossen(){ if(!wartet){ wartet = true; requestAnimationFrame(pruefen); } }
+  addEventListener('scroll', anstossen, {passive:true});
+  addEventListener('resize', anstossen);
+  pruefen();
+})();
