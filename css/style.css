@@ -1003,9 +1003,9 @@ details.pk.zu .pkp{transform:none;border-color:rgba(255,255,255,.14);color:rgba(
   .jbimg::after{background:linear-gradient(to right,rgba(17,17,17,0) 78.6%,rgba(17,17,17,0.043) 81.3%,rgba(17,17,17,0.156) 83.9%,rgba(17,17,17,0.316) 86.6%,rgba(17,17,17,0.5) 89.3%,rgba(17,17,17,0.684) 92%,rgba(17,17,17,0.844) 94.6%,rgba(17,17,17,0.957) 97.3%,rgba(17,17,17,1) 100%)}
 }
 /* Trainer: alle drei Knoepfe so gross wie bei Kai */
-.dktxt a[href="#ko"],.jbtxt a[href="#ko"],.kwbt{display:inline-flex;align-self:flex-start;width:fit-content;margin-top:32px!important;padding:12px 28px!important;font-size:11.5px!important;font-weight:700;letter-spacing:.16em!important;line-height:inherit;border-width:2px;border-style:solid}
-.jbtxt a[href="#ko"]{border-color:var(--r)}
-@media(max-width:480px){.dktxt a[href="#ko"],.jbtxt a[href="#ko"],.kwbt{font-size:9.5px!important;padding:10px 18px!important}}
+.dktxt a:is([href="#ko"],[href="#anfrage"]),.jbtxt a:is([href="#ko"],[href="#anfrage"]),.kwbt{display:inline-flex;align-self:flex-start;width:fit-content;margin-top:32px!important;padding:12px 28px!important;font-size:11.5px!important;font-weight:700;letter-spacing:.16em!important;line-height:inherit;border-width:2px;border-style:solid}
+.jbtxt a:is([href="#ko"],[href="#anfrage"]){border-color:var(--r)}
+@media(max-width:480px){.dktxt a:is([href="#ko"],[href="#anfrage"]),.jbtxt a:is([href="#ko"],[href="#anfrage"]),.kwbt{font-size:9.5px!important;padding:10px 18px!important}}
 /* keine feine Linie an der Fotokante */
 @media(min-width:1061px){
   .dkimg,.kwimg,.jbimg{background:none}
