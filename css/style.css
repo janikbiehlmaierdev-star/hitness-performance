@@ -1296,3 +1296,7 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
 /* Cookie-Hinweis: Knoepfe einzeilig, Ablehnen gut lesbar */
 .cb-decline{color:#fff;border-color:rgba(255,255,255,.45)}
 @media(max-width:720px){.cb-accept,.cb-decline{white-space:nowrap;padding-left:8px;padding-right:8px;letter-spacing:.06em;font-size:11px}.ftlegal{flex-wrap:wrap;gap:12px 28px}}
+
+/* Menue-Spruenge: Ueberschrift nicht unter der Kopfleiste */
+@media(max-width:720px){#pak,#gal,#ko{scroll-margin-top:36px}}
+#ig{scroll-margin-top:60px}
