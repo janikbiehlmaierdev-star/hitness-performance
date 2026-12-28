@@ -902,3 +902,6 @@ footer .ftc,.ftlegal button{font-size:10.5px}
 @media(max-width:720px){.ftgrid{grid-template-columns:1fr;gap:36px}footer .ftc{line-height:1.8}}
 footer .fta{white-space:nowrap}
 @media(max-width:360px){footer .fta{letter-spacing:.06em}}
+
+/* Logo oben: freigestellt, ohne hellen Schein, Rot wie auf der Seite */
+.nl img,.nl img:hover{filter:none;opacity:1}
