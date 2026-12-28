@@ -249,3 +249,31 @@ document.querySelectorAll('#tes .tcd, #tes .tbig').forEach(function(k, i){
   k.insertBefore(b, k.firstChild);
   k.classList.add('tk');
 });
+
+// "Vertraut von" am Handy: Laufband mit einer zweiten Reihe, damit es ohne Sprung weiterlaeuft
+(function(){
+  var liste = document.querySelector('.vtl');
+  if(!liste) return;
+  var band = document.createElement('div'), reihe = document.createElement('div'), kopie = liste.cloneNode(true);
+  band.className = 'vtb'; reihe.className = 'vtw'; kopie.className = 'vtl vtk';
+  kopie.setAttribute('aria-hidden', 'true');
+  kopie.querySelectorAll('a').forEach(function(a){ a.tabIndex = -1; });
+  liste.replaceWith(band); band.appendChild(reihe); reihe.appendChild(liste); reihe.appendChild(kopie);
+  band.addEventListener('touchstart', function(){}, {passive:true});
+  function tempo(){ reihe.style.setProperty('--lauf', Math.round(liste.scrollWidth / 32) + 's'); }  // 32 Pixel pro Sekunde
+  tempo();
+  if(document.fonts) document.fonts.ready.then(tempo);
+  window.addEventListener('resize', tempo);
+})();
+
+// "Vertraut von": Antippen fuehrt zur Bewertung der Person und hebt sie kurz hervor
+document.querySelectorAll('.vtp').forEach(function(a){
+  a.addEventListener('click', function(){
+    var k = document.querySelector(a.getAttribute('href'));
+    if(!k) return;
+    var b = k.querySelector('.tkb');
+    k.classList.add('auf');
+    if(b) b.setAttribute('aria-expanded', 'true');
+    k.classList.remove('ziel'); k.offsetWidth; k.classList.add('ziel');
+  });
+});
