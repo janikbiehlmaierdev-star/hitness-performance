@@ -1308,3 +1308,6 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
   #tes .wrap{--rand:var(--linie);padding:0}.vtn{font-size:clamp(2.1rem,3.3vw,5rem)}.ac:first-child .ab{padding-left:var(--linie)}}
 @media(min-width:721px) and (max-width:1060px){.hlft,.dktxt,.jbtxt,.kwtxt{padding-left:48px}.pzw{padding-left:48px;padding-right:48px}.ko2-info{padding-left:48px}.ko2-form,.hrgt{padding-left:48px;padding-right:48px}}
 @media(max-width:720px){.hlft,.dktxt,.jbtxt,.kwtxt,.ko2-info{padding-left:24px}.ko2-form,.hrgt{padding-left:24px;padding-right:24px}}
+
+/* Karte: kleinere Flaeche mit Adresse */
+.maps-consent{height:auto;padding:52px 24px}.mapo{display:flex;align-items:center;gap:12px;font:400 1.9rem/1 var(--D);letter-spacing:.05em;color:#fff;text-align:center}.mapo svg{color:var(--r);flex-shrink:0}@media(max-width:720px){.maps-consent{padding:40px 24px}.mapo{font-size:1.5rem}}
