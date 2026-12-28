@@ -26,6 +26,32 @@ window.closeLegal = closeLegal;
   window.addEventListener('scroll', onScroll, {passive:true});
   onScroll();
 
+  // --- Pfeil nach oben: Farbe passt sich dem Hintergrund an ---
+  function redBehind(x, y){
+    var els = document.elementsFromPoint(x, y);
+    for(var i = 0; i < els.length; i++){
+      var el = els[i];
+      if(stt.contains(el)) continue;
+      if(el.tagName === 'IMG' || el.tagName === 'IFRAME') return false;
+      var c = (getComputedStyle(el).backgroundColor.match(/[\d.]+/g) || []).map(Number);
+      if(c.length < 3 || (c.length > 3 && c[3] < 0.5)) continue;
+      return c[0] > 120 && c[1] < 80 && c[2] < 100;
+    }
+    return false;
+  }
+  var sttTick = false;
+  function sttColor(){
+    sttTick = false;
+    var r = stt.getBoundingClientRect();
+    stt.classList.toggle('on-red', redBehind(r.left + r.width / 2, r.top + r.height / 2));
+  }
+  function sttQueue(){
+    if(!sttTick){ sttTick = true; requestAnimationFrame(sttColor); }
+  }
+  window.addEventListener('scroll', sttQueue, {passive:true});
+  window.addEventListener('resize', sttQueue);
+  sttQueue();
+
   // --- Hamburger ---
   var hB = document.getElementById('hB');
   var mV = document.getElementById('mV');
