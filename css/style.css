@@ -1287,3 +1287,8 @@ html.menue-offen{scrollbar-gutter:stable}
 footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-gradient(to bottom,#080808 0%,#25080a 10%,#550913 25%,#7d0b1b 40%,#9c0d23 55%,#b30e29 70%,#c2102d 85%,#C8102E 100%) 0 0/100% var(--vl) no-repeat var(--r)}
 #ig{border-bottom:0;padding-bottom:28px}
 @media(max-width:720px){footer{padding-top:calc(var(--vl) + 6px)}}
+
+/* Zitat oben: Name am Handy und Tablet, Link einzeilig */
+.pzcta{white-space:nowrap}.pzt{display:none}
+@media(max-width:900px){.pzbar{grid-row:1/3}.pzcard{display:grid;grid-template-columns:auto 1fr;grid-column:2;justify-items:start;align-items:center;gap:6px 14px;text-align:left;border:0;background:none;padding:26px 0 0}.pzname{order:-1;margin:0;font-size:2rem}.pzbadge{margin:0;font-size:.85rem;padding:5px 10px 4px}.pzrole{grid-column:1/-1;margin:0;font-size:13px;color:rgba(255,255,255,.72)}.pzrole br{display:none}.pzt{display:inline}.pzcta{display:none}}
+@media(max-width:600px){.pzcard{grid-column:1}}
