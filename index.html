@@ -20,7 +20,7 @@
 <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-logo-192.png?v=3"/>
 <link rel="apple-touch-icon" href="images/favicon-logo-192.png?v=3"/>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="css/style.css?v=22"/>
+<link rel="stylesheet" href="css/style.css?v=23"/>
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -144,6 +144,7 @@
         <div><div class="acat">Kraftsport</div><div class="atit">Kraft &amp; Athletiktraining</div><div class="adsc">Kontinuierliche Technikkorrektur und optimale Gewichtssteuerung f&uuml;r maximale, nachhaltige Fortschritte.</div></div>
       </div>
       <div class="aarr" aria-hidden="true">&#x2192;</div>
+      <a class="alk" href="#anfrage" data-thema="Kraft &amp; Athletiktraining" aria-label="Kraft &amp; Athletiktraining: Training anfragen"></a>
     </div>
     <div class="ac">
       <img src="images/ang2-kampfsport.jpg" alt="Boxen Kickboxen Thaiboxen Pratzentraining Heidelberg" loading="lazy"/>
@@ -152,6 +153,7 @@
         <div><div class="acat">Kampfsport</div><div class="atit">Boxen, Kickboxen &amp; Thaiboxen</div><div class="adsc">Technik, Kondition und Pratzentraining, vom Einsteiger bis zum Wettkampfsportler.</div></div>
       </div>
       <div class="aarr" aria-hidden="true">&#x2192;</div>
+      <a class="alk" href="#anfrage" data-thema="Boxen, Kickboxen &amp; Thaiboxen" aria-label="Boxen, Kickboxen &amp; Thaiboxen: Training anfragen"></a>
     </div>
     <div class="ac">
       <img src="images/ang3-ernaehrung.jpg" alt="Individuelle Ernaehrungsberatung und Fettmessung" loading="lazy"/>
@@ -160,6 +162,7 @@
         <div><div class="acat">Ern&auml;hrung</div><div class="atit">Ern&auml;hrungsberatung &amp; Fettmessung</div><div class="adsc">Wissenschaftlich fundierte Beratung mit regelm&auml;&szlig;iger K&ouml;rperfettanalyse f&uuml;r messbare Ergebnisse.</div></div>
       </div>
       <div class="aarr" aria-hidden="true">&#x2192;</div>
+      <a class="alk" href="#anfrage" data-thema="Ern&auml;hrungsberatung &amp; Fettmessung" aria-label="Ern&auml;hrungsberatung &amp; Fettmessung: Training anfragen"></a>
     </div>
     <div class="ac">
       <img src="images/ang4-wettkampf.jpg" alt="Wettkampftraining und Vorbereitung HITness Performance" loading="lazy"/>
@@ -168,6 +171,7 @@
         <div><div class="acat">Wettkampf</div><div class="atit">Wettkampf-Training &amp; Vorbereitung</div><div class="adsc">Spezialisierte Vorbereitung in Kraft- und Kampfsport, entwickelt von mehrfachen Europameistern.</div></div>
       </div>
       <div class="aarr" aria-hidden="true">&#x2192;</div>
+      <a class="alk" href="#anfrage" data-thema="Wettkampf-Training &amp; Vorbereitung" aria-label="Wettkampf-Training &amp; Vorbereitung: Training anfragen"></a>
     </div>
   </div>
 </section>
@@ -506,8 +510,7 @@
   <div class="ko2-grid">
     <!-- LEFT: photo + info overlay -->
     <div class="ko2-photo">
-      <img src="images/kontakt.jpg" alt="Training in HITness Performance"/>
-      <div class="ko2-overlay"></div>
+      <div class="ko2-bild"><img src="images/kontakt.jpg" alt="Training in HITness Performance"/><div class="ko2-overlay"></div></div>
       <div class="ko2-info">
         <div class="ko2-badge">HITNESS CENTER HEIDELBERG</div>
         <div class="ko2-row">
@@ -541,7 +544,7 @@
     </div>
 
     <!-- RIGHT: form -->
-    <div class="ko2-form" rv d="1">
+    <div class="ko2-form" id="anfrage" rv d="1">
       <div class="kfh">PROBETRAINING <em>VEREINBAREN</em></div>
       <p class="kfs">F&uuml;llen Sie das Formular aus, wir melden uns schnellstm&ouml;glich bei Ihnen.</p>
       <form id="kForm" onsubmit="sendKForm(event)">
@@ -561,6 +564,10 @@
             <option>12er Karte</option>
             <option>24er Karte (Transformation)</option>
             <option>Kleingruppentraining</option>
+            <option>Kraft &amp; Athletiktraining</option>
+            <option>Boxen, Kickboxen &amp; Thaiboxen</option>
+            <option>Ern&auml;hrungsberatung &amp; Fettmessung</option>
+            <option>Wettkampf-Training &amp; Vorbereitung</option>
           </select>
         </div>
         <div class="fg"><label for="kMS">Nachricht</label><textarea id="kMS" name="nachricht" placeholder="Ihre Fragen, Ziele oder W&uuml;nsche ..."></textarea></div>
@@ -787,7 +794,7 @@
 <button id="stt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Nach oben">&#8593;</button>
 
 
-<script src="js/main.js?v=7" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="js/main.js?v=8" defer onerror="document.documentElement.classList.remove('js')"></script>
 
 <!-- DSGVO Cookie Banner -->
 <div id="cookie-banner" class="hidden">
