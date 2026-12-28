@@ -321,3 +321,15 @@ document.querySelectorAll('.alk').forEach(function(a){
   }, {threshold: .25});
   document.querySelectorAll('.mc').forEach(function(m){ o.observe(m); });
 })();
+
+// Galerie: Bilder, die gleichzeitig ins Bild kommen, erscheinen einmal kurz nacheinander
+(function(){
+  var o = new IntersectionObserver(function(l){
+    l.filter(function(e){ return e.isIntersecting; }).forEach(function(e, i){
+      e.target.style.transitionDelay = i * .12 + 's';
+      e.target.classList.add('da');
+      o.unobserve(e.target);
+    });
+  }, {rootMargin: '0px 0px -50px 0px'});
+  document.querySelectorAll('.gi').forEach(function(g){ o.observe(g); });
+})();
