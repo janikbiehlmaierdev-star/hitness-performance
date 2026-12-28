@@ -1009,3 +1009,17 @@ details.pk.zu .pkp{transform:none;border-color:rgba(255,255,255,.14);color:rgba(
   .dkimg img,.kwimg img{clip-path:inset(0 0 0 3px)}
   .jbimg img{clip-path:inset(0 3px 0 0)}
 }
+/* Angebot: Ueberschrift auf einer Linie mit den anderen */
+.ahdr{padding-left:48px;padding-right:48px}
+@media(max-width:720px){.ahdr{padding:36px 24px 24px}#ang{scroll-margin-top:44px}}
+/* Daniel und Kai: Foto auch rechts 6vw breiter, damit beide in der Mitte ihrer Seite stehen (wie Janik) */
+@media(min-width:1061px){
+  .dkimg,.kwimg{margin-right:-6vw}
+  .dkimg::after{background:linear-gradient(to left,rgba(245,243,239,0) 80.7%,rgba(245,243,239,0.043) 83.1%,rgba(245,243,239,0.156) 85.5%,rgba(245,243,239,0.316) 87.9%,rgba(245,243,239,0.5) 90.3%,rgba(245,243,239,0.684) 92.7%,rgba(245,243,239,0.844) 95.2%,rgba(245,243,239,0.957) 97.6%,rgba(245,243,239,1) 100%)}
+  .kwimg::after{background:linear-gradient(to left,rgba(200,16,46,0) 80.7%,rgba(200,16,46,0.043) 83.1%,rgba(200,16,46,0.156) 85.5%,rgba(200,16,46,0.316) 87.9%,rgba(200,16,46,0.5) 90.3%,rgba(200,16,46,0.684) 92.7%,rgba(200,16,46,0.844) 95.2%,rgba(200,16,46,0.957) 97.6%,rgba(200,16,46,1) 100%)}
+}
+/* Abschnittshoehe bleibt wie vorher, auch auf sehr breiten Monitoren */
+@media(min-width:1061px){
+  .dkimg,.kwimg{min-height:42vw}
+  .dkimg img,.kwimg img{position:absolute;inset:0}
+}
