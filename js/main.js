@@ -277,3 +277,14 @@ document.querySelectorAll('.vtp').forEach(function(a){
     k.classList.remove('ziel'); k.offsetWidth; k.classList.add('ziel');
   });
 });
+
+// ── Angebot-Karten: Thema im Formular vorauswaehlen ──────────────────────────
+document.querySelectorAll('.alk').forEach(function(a){
+  a.addEventListener('click', function(){
+    var s = document.getElementById('kIN');
+    s.value = a.dataset.thema;
+    s.classList.remove('gewaehlt');
+    void s.offsetWidth;
+    s.classList.add('gewaehlt');
+  });
+});
