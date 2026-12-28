@@ -313,3 +313,11 @@ document.querySelectorAll('.alk').forEach(function(a){
   addEventListener('resize', anstossen);
   pruefen();
 })();
+
+// Die Methode: rote Linie zieht sich auf, danach kommt der Text
+(function(){
+  var o = new IntersectionObserver(function(l){
+    l.forEach(function(e){ if(e.isIntersecting){ e.target.classList.add('da'); o.unobserve(e.target); } });
+  }, {threshold: .25});
+  document.querySelectorAll('.mc').forEach(function(m){ o.observe(m); });
+})();
