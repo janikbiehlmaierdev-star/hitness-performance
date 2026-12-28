@@ -850,3 +850,12 @@ span.ftg {
   .cb-accept,.cb-decline{flex:1;text-align:center}
 }
 
+
+/* Kontakt auf Handy/Tablet: Fotobox waechst mit, damit Adresse, Telefon und E-Mail sichtbar und antippbar sind */
+@media(max-width:900px){
+  .ko2-photo{ display:flex;align-items:flex-end;padding-top:56px; }
+  .ko2-photo img{ position:absolute;inset:0; }
+  .ko2-overlay{ background:linear-gradient(to top, rgba(8,8,8,.94) 0%, rgba(8,8,8,.6) 65%, rgba(8,8,8,.35) 100%); }
+  .ko2-info{ position:relative;width:100%; }
+  .ko2-val a{ display:inline-block;padding:6px 0; }
+}
