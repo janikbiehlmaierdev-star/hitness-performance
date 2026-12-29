@@ -310,3 +310,4 @@ html.hell #ang .aarr{border-color:rgba(20,20,20,.55)!important;color:#141414!imp
 @media(hover:hover){html.hell #ang .ac:hover img{filter:brightness(1.05) saturate(1.1)!important}html.hell #ang .ac:hover .aarr{background:var(--r)!important;color:#fff!important;border-color:var(--r)!important}}
 html.hell #methode .mg.mg{background:none!important}
 @media(max-width:1060px){html.hell #ang .ab.ab{background:linear-gradient(to bottom,rgba(245,243,239,.9) 0,rgba(245,243,239,.7) 20%,rgba(245,243,239,0) 40%),linear-gradient(to top,rgba(245,243,239,.97) 0,rgba(245,243,239,.88) 38%,rgba(245,243,239,0) 66%)!important}}
+@media(max-width:720px){html.hell .mcb{color:#141414!important}html.hell .mcb:focus-visible{outline-color:#141414}html.hell #methode .mc.mc:not(.auf){background:#e6e3dc!important}html.hell #methode .mc.auf.auf{background:#fff!important}}

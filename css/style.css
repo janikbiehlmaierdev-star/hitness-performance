@@ -1383,3 +1383,24 @@ html:not(.js) .sm{display:none!important}
 @media(max-width:1060px){#methode .mc{background:rgba(21,21,21,.93)}
 .mbild{background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.66) 24%,rgba(var(--v),.1) 48%,rgba(var(--v),.2) 62%,rgb(var(--v)) 100%),linear-gradient(to right,rgba(var(--v),.75) 0,rgba(var(--v),.45) 28%,rgba(var(--v),0) 55%),url(../images/cta-bg.jpg) 76% 0/cover no-repeat}}
 @media(min-width:2000px){#ang .atit{font-size:1.75rem}#ang .atit,#ang .ac:hover .atit{min-height:0}#ang .adsc{min-height:3.2em}}
+
+/* Die Methode am Handy: drei senkrechte Reiter, einer ist immer offen */
+.mcb{display:none}
+@media(max-width:720px){
+  .js #methode .mg{--s:54px;display:flex;gap:6px;container-type:inline-size}
+  .js #methode .mc{flex:0 1 var(--s);min-width:0;padding:0 0 24px;background:rgba(28,28,28,.96);transition:flex-grow .45s cubic-bezier(.23,1,.32,1),background-color .3s}
+  .js #methode .mc.auf{flex-grow:1;background:rgba(14,14,14,.95)}
+  .js #methode .mn{top:18px;left:0;right:auto;width:var(--s);text-align:center;font-size:2.1rem;letter-spacing:0}
+  .js #methode .mt,.js #methode .mp{width:calc(100cqw - 2*var(--s) - 12px - 32px);margin-left:16px;opacity:0;visibility:hidden;transform:none;transition:opacity .15s,visibility 0s .15s!important}
+  .js #methode .mt{margin-top:68px;margin-bottom:12px;font-size:1.85rem}
+  .js #methode .mp{font-size:14.5px;line-height:1.7;hyphens:auto}
+  .js #methode .auf .mt,.js #methode .auf .mp{opacity:1;visibility:visible;transition:opacity .3s .16s,visibility 0s!important}
+  .js .mcb{display:block;position:absolute;inset:0;z-index:2;width:100%;padding:0;border:0;background:none;color:#fff;cursor:pointer;-webkit-tap-highlight-color:transparent}
+  .mcb span{position:absolute;left:50%;top:74px;writing-mode:vertical-rl;transform:translateX(-50%);font:400 1.6rem/1 var(--D);letter-spacing:.07em;text-transform:uppercase;white-space:nowrap;transition:opacity .25s .12s}
+  .mcb i{position:absolute;left:50%;bottom:12px;width:30px;height:30px;margin-left:-15px;background:linear-gradient(#fff,#fff) center/12px 2px no-repeat,linear-gradient(#fff,#fff) center/2px 12px no-repeat,var(--r);transition:opacity .25s .12s}
+  .mcb:active i{transform:scale(.92)}
+  .mcb:focus-visible{outline:2px solid #fff;outline-offset:-4px}
+  .auf .mcb{pointer-events:none}.auf .mcb span,.auf .mcb i{opacity:0;transition:opacity .1s}
+}
+@media(max-width:359px){.js #methode .mg{--s:46px}.js #methode .mt{font-size:1.6rem}.js #methode .mp{font-size:13.5px}}
+@media(prefers-reduced-motion:reduce){.js #methode .mc,.js #methode .mc :is(.mt,.mp,.mcb span,.mcb i){transition:none!important}}
