@@ -25,8 +25,8 @@
 <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-logo-32.png?v=3"/>
 <link rel="icon" type="image/png" sizes="192x192" href="images/favicon-logo-192.png?v=3"/>
 <link rel="apple-touch-icon" href="images/favicon-logo-192.png?v=3"/>
-<link rel="stylesheet" href="css/style.css?v=39"/>
-<link rel="stylesheet" href="css/hell.css?v=2"/>
+<link rel="stylesheet" href="css/style.css?v=40"/>
+<link rel="stylesheet" href="css/hell.css?v=3"/>
 <script>try{if(localStorage.getItem('hp_ansicht')==='hell')document.documentElement.classList.add('hell')}catch(e){}</script>
 <script>document.documentElement.classList.add("js")</script>
 </head>
@@ -118,23 +118,26 @@
     <span class="ey" rv>Unsere Philosophie</span>
     <h2 style="font-family:var(--D);font-size:clamp(3rem,5vw,5.5rem);letter-spacing:.04em;color:#fff;line-height:.9" rv d="1">DIE METHODE</h2>
     <div class="mg" rv d="2">
-      <div class="mc">
+      <div class="mc auf">
+        <button class="mcb" type="button" aria-expanded="true" aria-controls="mt1"><span>Individuell</span><i aria-hidden="true"></i></button>
         <div class="mn" aria-hidden="true">01</div>
         <div class="mln"></div>
         <div class="mt">INDIVIDUELL</div>
-        <p class="mp">Kein Standard-Programm. Jede Einheit wird exklusiv auf Ihren K&ouml;rper, Ihre Ziele und Ihren Alltag zugeschnitten, ob F&uuml;hrungskraft, Leistungssportler oder Einsteiger.</p>
+        <p class="mp" id="mt1">Kein Standard-Programm. Jede Einheit wird exklusiv auf Ihren K&ouml;rper, Ihre Ziele und Ihren Alltag zugeschnitten, ob F&uuml;hrungskraft, Leistungssportler oder Einsteiger.</p>
       </div>
       <div class="mc">
+        <button class="mcb" type="button" aria-expanded="false" aria-controls="mt2"><span>Messbar</span><i aria-hidden="true"></i></button>
         <div class="mn" aria-hidden="true">02</div>
         <div class="mln"></div>
         <div class="mt">MESSBAR</div>
-        <p class="mp">Regelm&auml;&szlig;ige Checkups mit K&ouml;rpergewicht, K&ouml;rperfettanalyse und Leistungstests zeigen Ihren Fortschritt schwarz auf wei&szlig;. Keine Vermutungen, nur Daten.</p>
+        <p class="mp" id="mt2">Regelm&auml;&szlig;ige Checkups mit K&ouml;rpergewicht, K&ouml;rperfettanalyse und Leistungstests zeigen Ihren Fortschritt schwarz auf wei&szlig;. Keine Vermutungen, nur Daten.</p>
       </div>
       <div class="mc">
+        <button class="mcb" type="button" aria-expanded="false" aria-controls="mt3"><span>Effizient</span><i aria-hidden="true"></i></button>
         <div class="mn" aria-hidden="true">03</div>
         <div class="mln"></div>
         <div class="mt">EFFIZIENT</div>
-        <p class="mp">60 Minuten. 100% Fokus. Maximale Wirkung. Flexible Termingestaltung, die sich Ihrem vollen Kalender anpasst, nicht umgekehrt.</p>
+        <p class="mp" id="mt3">60 Minuten. 100% Fokus. Maximale Wirkung. Flexible Termingestaltung, die sich Ihrem vollen Kalender anpasst, nicht umgekehrt.</p>
       </div>
     </div>
   </div>
@@ -806,7 +809,7 @@
 <button id="stt" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Nach oben">&#8593;</button>
 
 
-<script src="js/main.js?v=13" defer onerror="document.documentElement.classList.remove('js')"></script>
+<script src="js/main.js?v=14" defer onerror="document.documentElement.classList.remove('js')"></script>
 
 <!-- DSGVO Cookie Banner -->
 <div id="cookie-banner" class="hidden">
