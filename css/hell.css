@@ -295,3 +295,18 @@ html.hell #trdk .bgr:hover,html.hell #trjb .bgr:hover{background:#fff!important;
 html.hell #trjb .bgr:hover{background:#141414!important;border-color:#141414!important;color:#fff!important}
 html.hell .iglogo:hover{background:#141414!important;color:#fff!important;border-color:#141414!important}
 }
+
+/* Die Methode und Unser Angebot in Hell */
+html.hell .mbild{--v:245,243,239}
+html.hell #methode .mc.mc{background:rgba(255,255,255,.93)!important;border-color:var(--r)!important}
+html.hell #methode .mc:hover{background:#fff!important}
+html.hell #methode .mp.mp{color:#3d3d3d!important}
+html.hell #methode .mn.mn{-webkit-text-fill-color:#141414!important}
+html.hell #ang .ab.ab{background:linear-gradient(to top,rgba(245,243,239,.97) 0,rgba(245,243,239,.86) 32%,rgba(245,243,239,.4) 50%,rgba(245,243,239,0) 64%)!important}
+html.hell #ang .an.an{color:#141414!important}
+html.hell #ang .adsc.adsc{color:#2b2b2b!important}
+html.hell #ang .acat{color:#fff!important}
+html.hell #ang .aarr{border-color:rgba(20,20,20,.55)!important;color:#141414!important;background:rgba(245,243,239,.5)}
+@media(hover:hover){html.hell #ang .ac:hover img{filter:brightness(1.05) saturate(1.1)!important}html.hell #ang .ac:hover .aarr{background:var(--r)!important;color:#fff!important;border-color:var(--r)!important}}
+html.hell #methode .mg.mg{background:none!important}
+@media(max-width:1060px){html.hell #ang .ab.ab{background:linear-gradient(to bottom,rgba(245,243,239,.9) 0,rgba(245,243,239,.7) 20%,rgba(245,243,239,0) 40%),linear-gradient(to top,rgba(245,243,239,.97) 0,rgba(245,243,239,.88) 38%,rgba(245,243,239,0) 66%)!important}}

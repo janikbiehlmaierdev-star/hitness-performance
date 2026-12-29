@@ -1352,3 +1352,34 @@ nav .nw>.sm{display:none;margin-left:auto;color:#fff}
 html:not(.js) .sm{display:none!important}
 ::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}::view-transition-old(hantel){display:none}::view-transition-new(hantel){animation:none}
 @media(prefers-reduced-motion:reduce){.sm{transition:none}}
+
+/* Die Methode: Graffiti-Wand im Hintergrund, drei Kaesten davor */
+#methode .wrap{position:relative;z-index:2}
+.mbild{--v:8,8,8;position:absolute;inset:0;z-index:0;pointer-events:none;background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.72) 90px,rgba(var(--v),.22) 250px,rgba(var(--v),.22) 420px,rgba(var(--v),.8) 660px,rgb(var(--v)) 780px),linear-gradient(to right,rgba(var(--v),.85) 0,rgba(var(--v),0) 55%),url(../images/cta-bg.jpg) center min(0px,calc(440px - 38.4vw))/100% auto no-repeat}
+#methode .mg{background:none;border:0;gap:18px;margin-top:210px}
+#methode .mc{background:rgba(8,8,8,.86);border:0;border-top:3px solid var(--r);padding:40px 36px 44px}
+#methode .mc:hover{background:rgba(16,16,16,.94)}
+#methode .mln{display:none}
+#methode .mn{opacity:1;font-size:4.2rem;top:24px;right:28px;mix-blend-mode:normal}
+#methode .mp{color:#ddd;font-size:15.5px}
+@media(max-width:1060px){
+  .mbild{height:max(400px,66vw);bottom:auto;background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.6) 22%,rgba(var(--v),.12) 45%,rgba(var(--v),.2) 62%,rgb(var(--v)) 100%),linear-gradient(to right,rgba(var(--v),.6) 0,rgba(var(--v),0) 60%),url(../images/cta-bg.jpg) 76% 0/cover no-repeat}
+  #methode .mg{gap:14px;margin-top:max(120px,17vw)}
+}
+@media(max-width:720px){#methode .mc{padding:28px 24px 30px}#methode .mn{font-size:3.2rem;top:18px;right:20px}#methode .mp{font-size:14.5px}}
+
+/* Unser Angebot: helle Fotos, groessere Titel, Beschreibung immer sichtbar */
+#ang .ac img{filter:brightness(.95) saturate(1.08)}
+#ang .an{font-size:4.2rem;color:rgba(255,255,255,.88)}
+#ang .ab{background:linear-gradient(to top,rgba(8,8,8,.94) 0,rgba(8,8,8,.74) 30%,rgba(8,8,8,.3) 48%,rgba(8,8,8,0) 62%)}
+#ang .acat{display:inline-block;background:var(--r);color:#fff;font-size:10px;letter-spacing:.18em;padding:5px 7px 5px 9px;margin-bottom:12px}
+#ang .atit{font-size:1.95rem}
+#ang .adsc{max-height:none;opacity:1;color:rgba(255,255,255,.9);font-size:14px}
+#ang .aarr{border-color:rgba(255,255,255,.55);color:#fff}
+@media(min-width:1061px){.agr{grid-template-rows:600px}#ang .atit,#ang .ac:hover .atit{min-height:2.1em}#ang .adsc{min-height:4.8em}}
+@media(hover:hover){#ang .ac:hover img{filter:brightness(1.05) saturate(1.1)}#ang .ac:hover .an{color:#fff}#ang .ac:hover .aarr{border-color:var(--r)}}
+@media(max-width:720px){#ang .ac{height:350px}#ang .an{font-size:3.4rem}#ang .atit{font-size:1.75rem}}
+@media(min-width:1061px){.mbild{background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.72) 90px,rgba(var(--v),.18) 250px,rgba(var(--v),.18) 420px,rgba(var(--v),.8) 660px,rgb(var(--v)) 780px),linear-gradient(to right,rgba(var(--v),.9) 0,rgba(var(--v),.7) 28%,rgba(var(--v),0) 58%),url(../images/cta-bg.jpg) center min(0px,calc(440px - 38.4vw))/100% auto no-repeat}}
+@media(max-width:1060px){#methode .mc{background:rgba(21,21,21,.93)}
+.mbild{background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.66) 24%,rgba(var(--v),.1) 48%,rgba(var(--v),.2) 62%,rgb(var(--v)) 100%),linear-gradient(to right,rgba(var(--v),.75) 0,rgba(var(--v),.45) 28%,rgba(var(--v),0) 55%),url(../images/cta-bg.jpg) 76% 0/cover no-repeat}}
+@media(min-width:2000px){#ang .atit{font-size:1.75rem}#ang .atit,#ang .ac:hover .atit{min-height:0}#ang .adsc{min-height:3.2em}}
