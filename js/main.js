@@ -70,6 +70,64 @@ window.closeLegal = closeLegal;
   window.matchMedia('(min-width:1061px)').addEventListener('change', function(e){ if(e.matches && mV.classList.contains('open')) menue(false); });
   window.cM = function(){ menue(false); };
 
+  // --- Sonne/Mond an der Hantel: helle oder dunkle Ansicht, Auswahl bleibt gespeichert ---
+  var wurzel = document.documentElement;
+  var smB = document.querySelectorAll('.sm');
+  var smSeite = wurzel.classList.contains('hell') ? 1 : 0, smLaeuft = false, smBlende = null;
+  function smWeich(p, a, z){ p = Math.min(1, Math.max(0, (p - a) / (z - a))); return p * p * (3 - 2 * p); }
+  // seite 0: Mond oben (dunkel), seite 1: Sonne oben (hell). p = 0 bis 1: die Hantel dreht sich wie ein Mixer, in der Mitte
+  // entsteht ein Wirbel, der Sonne und Mond verschluckt und sie auf der jeweils anderen Seite wieder herausschiesst
+  function smBild(seite, p){
+    var dreh = 540 * smWeich(p, 0, 1);
+    var wirbel = smWeich(p, .28, .42) * (1 - smWeich(p, .6, .74));
+    var raus = Math.min(1, Math.max(0, (p - .58) / .42)) - 1;
+    var r = p < .5 ? 15 * (1 - Math.pow(smWeich(p, .04, .46), 1.3)) : p < .58 ? 0 : 15 * (1 + 2.6 * raus * raus * raus + 1.6 * raus * raus);
+    var g = .3 + .7 * Math.min(1, Math.max(0, (r - 2) / 11)), da = Math.min(1, Math.max(0, (r - 1.5) / 4));
+    var w = (45 - dreh + (seite ? 180 : 0)) * Math.PI / 180, x = r * Math.cos(w), y = r * Math.sin(w);
+    smB.forEach(function(b){
+      var teil = function(k){ return b.querySelector(k); };
+      teil('.dr').setAttribute('transform', 'rotate(' + (-45 - dreh) + ')');
+      teil('.ha').setAttribute('opacity', 1 - wirbel);
+      teil('.wi').setAttribute('transform', 'rotate(' + (-1440 * p) + ') scale(' + (.3 + .7 * wirbel) + ')');
+      teil('.wi').setAttribute('opacity', wirbel);
+      teil('.so').setAttribute('transform', 'translate(' + x + ' ' + y + ') scale(' + g + ')');
+      teil('.mo').setAttribute('transform', 'translate(' + -x + ' ' + -y + ') scale(' + g + ')');
+      teil('.so').setAttribute('opacity', da); teil('.mo').setAttribute('opacity', da);
+    });
+  }
+  function smFahrt(){
+    var ziel = function(){ return wurzel.classList.contains('hell') ? 1 : 0; };
+    if(smLaeuft || smSeite === ziel()) return;
+    if(window.matchMedia('(prefers-reduced-motion:reduce)').matches){ smSeite = ziel(); smBild(smSeite, 0); return; }
+    var p = 0, vor = 0; smLaeuft = true;
+    requestAnimationFrame(function schritt(jetzt){
+      if(vor) p = Math.min(1, p + Math.min(100, jetzt - vor) / 1500);
+      vor = jetzt;
+      if(p < 1){ smBild(smSeite, p); requestAnimationFrame(schritt); return; }
+      smSeite = 1 - smSeite; smBild(smSeite, 0); smLaeuft = false; smFahrt();
+    });
+  }
+  function smText(){
+    var t = wurzel.classList.contains('hell') ? 'Dunkle Ansicht einschalten' : 'Helle Ansicht einschalten';
+    smB.forEach(function(k){ k.setAttribute('aria-label', t); k.title = t; });
+  }
+  function smWechsel(){
+    var hell = wurzel.classList.toggle('hell');
+    try{ localStorage.setItem('hp_ansicht', hell ? 'hell' : 'dunkel'); }catch(e){}
+    smText(); smFahrt();
+  }
+  smB.forEach(function(k){
+    k.addEventListener('click', function(){
+      // laeuft noch ein Wechsel, direkt umschalten: so bleibt auch schnelles Klicken sauber
+      if(smBlende || !document.startViewTransition || window.matchMedia('(prefers-reduced-motion:reduce)').matches){ smWechsel(); return; }
+      smBlende = document.startViewTransition(smWechsel);
+      var frei = function(){ smBlende = null; };
+      smBlende.ready.catch(function(){});
+      smBlende.finished.then(frei, frei);
+    });
+  });
+  smText(); smBild(smSeite, 0);
+
   // --- Reveal on scroll ---
   var rvEls = document.querySelectorAll('[rv]');
   var rvObs = new IntersectionObserver(function(entries){
