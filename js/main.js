@@ -391,3 +391,18 @@ document.querySelectorAll('.alk').forEach(function(a){
   }, {rootMargin: '0px 0px -50px 0px'});
   document.querySelectorAll('.gi').forEach(function(g){ o.observe(g); });
 })();
+
+/* Die Methode am Handy: Reiter oeffnen */
+(function(){
+  var k=[].slice.call(document.querySelectorAll('#methode .mc'));
+  k.forEach(function(m){
+    var b=m.querySelector('.mcb');
+    if(b)b.addEventListener('click',function(){
+      k.forEach(function(x){
+        var an=x===m,y=x.querySelector('.mcb');
+        x.classList.toggle('auf',an);
+        if(y)y.setAttribute('aria-expanded',an);
+      });
+    });
+  });
+})();
