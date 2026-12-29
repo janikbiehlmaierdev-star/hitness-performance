@@ -1416,3 +1416,16 @@ html:not(.js) .sm{display:none!important}
 @media(max-width:720px){#methode{padding-top:172px}
   .mbild{height:315px;background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.3) 28px,rgba(var(--v),.05) 60px,rgba(var(--v),.12) 125px,rgba(var(--v),.8) 170px,rgba(var(--v),.88) 230px,rgb(var(--v)) 310px),url(../images/cta-bg.jpg) 72% -140px/auto 460px no-repeat}
 }
+
+/* Paul Zipser am Computer: grosser Name rechts statt Kasten */
+@media(min-width:901px){
+  .pzw{grid-template-columns:4px 1fr auto;gap:0 clamp(40px,5vw,84px);padding-top:68px;padding-bottom:68px}
+  .pztext{max-width:none;font-size:clamp(1.15rem,1.45vw,1.65rem);line-height:1.6;text-wrap:pretty}
+  .pzcard{align-items:flex-start;text-align:left;border:0;background:none;padding:0}
+  .pzbadge{margin-bottom:14px}
+  .pzname{font-size:clamp(5rem,8vw,8.5rem);line-height:.86;letter-spacing:.03em;margin-bottom:16px}
+  .pzname span{display:block}
+  .pzname span+span{color:transparent;-webkit-text-stroke:1.5px rgba(255,255,255,.6)}
+  .pzrole{margin:0;font-size:13.5px;color:rgba(255,255,255,.72)}
+  .pzcta{display:none}
+}
