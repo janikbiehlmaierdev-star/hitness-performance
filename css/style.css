@@ -1404,3 +1404,15 @@ html:not(.js) .sm{display:none!important}
 }
 @media(max-width:359px){.js #methode .mg{--s:46px}.js #methode .mt{font-size:1.6rem}.js #methode .mp{font-size:13.5px}}
 @media(prefers-reduced-motion:reduce){.js #methode .mc,.js #methode .mc :is(.mt,.mp,.mcb span,.mcb i){transition:none!important}}
+
+/* Die Methode: Ueberschrift direkt ueber den Kaesten, weniger Leerraum */
+@media(min-width:1061px){
+  #methode{padding:200px 0 20px}#methode .mg{margin-top:40px}#ang .ahdr{padding-top:68px}
+  .mbild{background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.5) 70px,rgba(var(--v),.12) 160px,rgba(var(--v),.16) 340px,rgba(var(--v),.8) 530px,rgb(var(--v)) 615px),linear-gradient(to right,rgba(var(--v),.9) 0,rgba(var(--v),.7) 28%,rgba(var(--v),0) 58%),url(../images/cta-bg.jpg) center min(0px,calc(322px - 38.4vw))/100% auto no-repeat}
+}
+@media(max-width:1060px){#methode{padding:222px 0 24px}#methode .mg{margin-top:26px}
+  .mbild{height:390px;background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.4) 40px,rgba(var(--v),.06) 95px,rgba(var(--v),.12) 165px,rgba(var(--v),.8) 222px,rgba(var(--v),.9) 300px,rgb(var(--v)) 385px),url(../images/cta-bg.jpg) center calc(185px - 38.4vw)/100% auto no-repeat}
+}
+@media(max-width:720px){#methode{padding-top:172px}
+  .mbild{height:315px;background:linear-gradient(to bottom,rgb(var(--v)) 0,rgba(var(--v),.3) 28px,rgba(var(--v),.05) 60px,rgba(var(--v),.12) 125px,rgba(var(--v),.8) 170px,rgba(var(--v),.88) 230px,rgb(var(--v)) 310px),url(../images/cta-bg.jpg) 72% -140px/auto 460px no-repeat}
+}
