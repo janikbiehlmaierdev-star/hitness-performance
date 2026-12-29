@@ -1337,3 +1337,18 @@ footer{--vl:clamp(130px,14vw,230px);padding-top:var(--vl);background:linear-grad
   .js .gi{opacity:0;transform:translateY(48px);transition:opacity .7s cubic-bezier(.23,1,.32,1),transform .7s cubic-bezier(.23,1,.32,1)}
   .js .gi.da{opacity:1;transform:none}
 }
+
+/* Sonne/Mond: helle oder dunkle Ansicht */
+.sm{position:relative;width:44px;height:44px;padding:0;border:0;background:none;color:#c4c4c4;cursor:pointer;flex-shrink:0;display:flex;align-items:center;justify-content:center;-webkit-tap-highlight-color:transparent;transition:color .2s,transform .16s cubic-bezier(.23,1,.32,1)}
+.sm:active{transform:scale(.94)}
+@media(hover:hover){.sm:hover{color:#fff}}
+.sm svg{width:28px;height:28px;fill:none;stroke:currentColor;stroke-width:1.75;stroke-linecap:round;stroke-linejoin:round;overflow:visible}
+.sm :is(.so circle,.mo path,.wi path){fill:currentColor}.sm .wi *{fill:currentColor;stroke:none}.sm .so path{stroke-width:1.7}.sm .mo path{stroke:none}
+.sm{view-transition-name:hantel}
+.nm .sm{margin:-8px -13px}
+nav .nw>.sm{display:none;margin-left:auto;color:#fff}
+@media(max-width:1060px){nav .nw>.sm{display:flex}.sm svg{width:29px;height:29px}}
+.menue-offen #nav .sm{pointer-events:auto}
+html:not(.js) .sm{display:none!important}
+::view-transition-old(root),::view-transition-new(root){animation-duration:.45s}::view-transition-old(hantel){display:none}::view-transition-new(hantel){animation:none}
+@media(prefers-reduced-motion:reduce){.sm{transition:none}}

@@ -1,0 +1,297 @@
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .bo,html.hell .bo:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1);border-top-color:rgba(20,20,20,0.448);border-right-color:rgba(20,20,20,0.448);border-bottom-color:rgba(20,20,20,0.448);border-left-color:rgba(20,20,20,0.448)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .bo:hover,html.hell .bo:hover:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,1);border-right-color:rgba(20,20,20,1);border-bottom-color:rgba(20,20,20,1);border-left-color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .nm a,html.hell .nm a:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.72)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .nm a:hover,html.hell .nm a:hover:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ham span,html.hell .ham span:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hov,html.hell .hov:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to right, rgba(245,243,239,0.82) 0%, rgba(245,243,239,0.18) 60%, rgba(245,243,239,0.65) 100%)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hkick,html.hell .hkick:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.50)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .l1,html.hell .l1:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .l3,html.hell .l3:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){-webkit-text-stroke-color:rgba(20,20,20,0.67)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsub,html.hell .hsub:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.62)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsn,html.hell .hsn:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsl,html.hell .hsl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.44)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .sarr,html.hell .sarr:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.28)}
+html.hell #methode{background-color:#f5f3ef}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mc,html.hell .mc:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:#f5f3ef}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mc:hover,html.hell .mc:hover:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(245,243,239,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mn,html.hell .mn:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.05)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mt,html.hell .mt:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mp,html.hell .mp:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell #ang{background-color:#f5f3ef}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac,html.hell .ac:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(245,243,239,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ab,html.hell .ab:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to top, rgba(245,243,239,0.8) 0%, rgba(245,243,239,0.1) 55%, transparent 100%)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .an,html.hell .an:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .atit,html.hell .atit:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .adsc,html.hell .adsc:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.67)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .aarr,html.hell .aarr:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.288);border-right-color:rgba(20,20,20,0.288);border-bottom-color:rgba(20,20,20,0.288);border-left-color:rgba(20,20,20,0.288);color:rgba(20,20,20,0.47)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ql.lt li,html.hell .ql.lt li:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.72)}
+html.hell #trjb{background-color:#fff}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .jbnm,html.hell .jbnm:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .jbrl,html.hell .jbrl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell #pak{background-color:#f5f3ef}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkh,html.hell .pkh:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pks,html.hell .pks:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) details.pk,html.hell details.pk:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:#fff}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) summary.pks2:hover,html.hell summary.pks2:hover:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(20,20,20,0.038)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkn,html.hell .pkn:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkp,html.hell .pkp:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.224);border-right-color:rgba(20,20,20,0.224);border-bottom-color:rgba(20,20,20,0.224);border-left-color:rgba(20,20,20,0.224);color:rgba(20,20,20,0.47)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkm,html.hell .pkm:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkd,html.hell .pkd:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.62)}
+html.hell #ko{background-color:#f5f3ef}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .kfh,html.hell .kfh:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .kfs,html.hell .kfs:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg label,html.hell .fg label:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.3)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg input,html.hell .fg input:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(20,20,20,0.064);border-top-color:rgba(20,20,20,0.144);border-right-color:rgba(20,20,20,0.144);border-bottom-color:rgba(20,20,20,0.144);border-left-color:rgba(20,20,20,0.144);color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg textarea,html.hell .fg textarea:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(20,20,20,0.064);border-top-color:rgba(20,20,20,0.144);border-right-color:rgba(20,20,20,0.144);border-bottom-color:rgba(20,20,20,0.144);border-left-color:rgba(20,20,20,0.144);color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg select,html.hell .fg select:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(20,20,20,0.064);border-top-color:rgba(20,20,20,0.144);border-right-color:rgba(20,20,20,0.144);border-bottom-color:rgba(20,20,20,0.144);border-left-color:rgba(20,20,20,0.144);color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg select option,html.hell .fg select option:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:#fff}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .gi-ov,html.hell .gi-ov:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(245,243,239,0.25)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-overlay,html.hell .ko2-overlay:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to right, rgba(245,243,239,0.05) 0%, rgba(245,243,239,0.55) 100%), linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.1) 55%)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-info,html.hell .ko2-info:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-lbl,html.hell .ko2-lbl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.62)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-hours,html.hell .ko2-hours:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.240)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-hlbl,html.hell .ko2-hlbl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.62)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-hrow,html.hell .ko2-hrow:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.92)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-form,html.hell .ko2-form:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(245,243,239,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-note,html.hell .ko2-note:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.47)}
+html.hell #pz{background-color:rgba(245,243,239,1);border-bottom-color:rgba(20,20,20,0.080)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pztext,html.hell .pztext:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1.00)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pzcard,html.hell .pzcard:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.128);border-right-color:rgba(20,20,20,0.128);border-bottom-color:rgba(20,20,20,0.128);border-left-color:rgba(20,20,20,0.128);background-color:rgba(20,20,20,0.032)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pzname,html.hell .pzname:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pzrole,html.hell .pzrole:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.57)}
+html.hell #ig{background-color:rgba(245,243,239,1);border-top-color:rgba(20,20,20,0.080);border-bottom-color:rgba(20,20,20,0.080)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .igh,html.hell .igh:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .igs,html.hell .igs:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell .legal-section{background-color:rgba(245,243,239,1);border-top-color:rgba(20,20,20,0.096)}
+html.hell .legal-wrap h1{color:rgba(20,20,20,1)}
+html.hell .legal-wrap h2{color:rgba(20,20,20,1);border-top-color:rgba(20,20,20,0.112)}
+html.hell .legal-wrap h3{color:rgba(20,20,20,0.67)}
+html.hell .legal-wrap p{color:rgba(20,20,20,0.77)}
+html.hell .legal-wrap li{color:rgba(20,20,20,0.77)}
+html.hell .legal-back{color:rgba(20,20,20,0.52)}
+html.hell .legal-back:hover{color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hrgt::before{background-image:linear-gradient(transparent 0%, rgb(102, 102, 102) 15%, rgb(192, 192, 192) 35%, rgba(20,20,20,1) 50%, rgb(192, 192, 192) 65%, rgb(102, 102, 102) 85%, transparent 100%)!important}
+@media (max-width: 480px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .l3,html.hell .l3:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){-webkit-text-stroke-color:rgba(20,20,20,0.52)}
+}
+html.hell #cookie-banner{background-color:rgba(245,243,239,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .cb-text,html.hell .cb-text:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.77)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .cb-text strong,html.hell .cb-text strong:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .cb-decline,html.hell .cb-decline:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.57);border-top-color:rgba(20,20,20,0.288);border-right-color:rgba(20,20,20,0.288);border-bottom-color:rgba(20,20,20,0.288);border-left-color:rgba(20,20,20,0.288)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .cb-decline:hover,html.hell .cb-decline:hover:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.800);border-right-color:rgba(20,20,20,0.800);border-bottom-color:rgba(20,20,20,0.800);border-left-color:rgba(20,20,20,0.800);color:rgba(20,20,20,0.87)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .maps-consent,html.hell .maps-consent:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-color:rgba(245,243,239,1);border-top-color:rgba(20,20,20,0.096)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .maps-consent p,html.hell .maps-consent p:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.57)}
+@media (max-width: 900px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-overlay,html.hell .ko2-overlay:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to top, rgba(245,243,239,0.94) 0%, rgba(245,243,239,0.6) 65%, rgba(245,243,239,0.35) 100%)}
+}
+@media (hover: none), (max-width: 1060px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .adsc,html.hell .adsc:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.90)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ab,html.hell .ab:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, transparent 85%)}
+}
+@media (max-width: 1060px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .jbimg::before{background-image:linear-gradient(to top, rgba(20,20,20,0.000) 76%, rgba(20,20,20,0.069) 79%, rgba(20,20,20,0.251) 82%, rgba(20,20,20,0.509) 85%, rgba(20,20,20,0.800) 88%, rgba(20,20,20,1.000) 91%, rgba(20,20,20,1.000) 94%, rgba(20,20,20,1.000) 97%, rgba(20,20,20,1) 100%)}
+}
+@media (min-width: 1061px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .jbimg::after{background-image:linear-gradient(to right, rgba(255,255,255,0) 78.6%, rgba(255,255,255,0.043) 81.3%, rgba(255,255,255,0.157) 83.9%, rgba(255,255,255,0.318) 86.6%, rgba(255,255,255,0.5) 89.3%, rgba(255,255,255,0.682) 92%, rgba(255,255,255,0.843) 94.6%, rgba(255,255,255,0.957) 97.3%, rgba(255,255,255,1) 100%)}
+}
+@media (min-width: 901px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-overlay,html.hell .ko2-overlay:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to top, rgba(245,243,239,0.96) 0%, rgba(245,243,239,0.84) 58%, rgba(245,243,239,0.15) 88%)}
+}
+@media (max-width: 900px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-overlay,html.hell .ko2-overlay:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(to top, rgba(245,243,239,0.96) 0%, rgba(245,243,239,0.84) 62%, rgba(245,243,239,0.66) 82%, rgba(245,243,239,0.3) 100%)}
+}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hkick,html.hell .hkick:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.84)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsub,html.hell .hsub:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.90)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsl,html.hell .hsl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.84)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .sarr,html.hell .sarr:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.72)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .adsc,html.hell .adsc:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.90)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mp,html.hell .mp:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pks,html.hell .pks:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkd,html.hell .pkd:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.86)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pkm,html.hell .pkm:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .jbrl,html.hell .jbrl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .kfs,html.hell .kfs:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .igs,html.hell .igs:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(85,85,85,1)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg label,html.hell .fg label:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.87)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-note,html.hell .ko2-note:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.77)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .fg ::placeholder{color:rgba(20,20,20,0.62)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-lbl,html.hell .ko2-lbl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.84)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-hlbl,html.hell .ko2-hlbl:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.84)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-hrow[style],html.hell .ko2-hrow[style]:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.77)!important}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .maps-consent p,html.hell .maps-consent p:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.82)}
+html.hell .legal-back{color:rgba(20,20,20,0.82)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac::before{background-image:linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, rgba(245,243,239,0) 85%)}
+@media (min-width: 1061px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac::before{background-image:linear-gradient(rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 18px, rgba(245,243,239,0.84) 37.5px, rgba(245,243,239,0.68) 57px, rgba(245,243,239,0.5) 75px, rgba(245,243,239,0.32) 93px, rgba(245,243,239,0.16) 112.5px, rgba(245,243,239,0.04) 132px, rgba(245,243,239,0) 150px), linear-gradient(to top, rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 20.4px, rgba(245,243,239,0.84) 42.5px, rgba(245,243,239,0.68) 64.6px, rgba(245,243,239,0.5) 85px, rgba(245,243,239,0.32) 105.4px, rgba(245,243,239,0.16) 127.5px, rgba(245,243,239,0.04) 149.6px, rgba(245,243,239,0) 170px), linear-gradient(to top, rgba(245,243,239,0.8) 0%, rgba(245,243,239,0.1) 55%, rgba(245,243,239,0) 100%)}
+}
+@media (min-width: 721px) and (max-width: 1060px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:nth-child(-n+2)::before{background-image:linear-gradient(rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 12px, rgba(245,243,239,0.84) 25px, rgba(245,243,239,0.68) 38px, rgba(245,243,239,0.5) 50px, rgba(245,243,239,0.32) 62px, rgba(245,243,239,0.16) 75px, rgba(245,243,239,0.04) 88px, rgba(245,243,239,0) 100px), linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, rgba(245,243,239,0) 85%)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:nth-child(n+3)::before{background-image:linear-gradient(to top, rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 10.8px, rgba(245,243,239,0.84) 22.5px, rgba(245,243,239,0.68) 34.2px, rgba(245,243,239,0.5) 45px, rgba(245,243,239,0.32) 55.8px, rgba(245,243,239,0.16) 67.5px, rgba(245,243,239,0.04) 79.2px, rgba(245,243,239,0) 90px), linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, rgba(245,243,239,0) 85%)}
+}
+@media (max-width: 720px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:first-child::before{background-image:linear-gradient(rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 10.8px, rgba(245,243,239,0.84) 22.5px, rgba(245,243,239,0.68) 34.2px, rgba(245,243,239,0.5) 45px, rgba(245,243,239,0.32) 55.8px, rgba(245,243,239,0.16) 67.5px, rgba(245,243,239,0.04) 79.2px, rgba(245,243,239,0) 90px), linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, rgba(245,243,239,0) 85%)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:last-child::before{background-image:linear-gradient(to top, rgba(245,243,239,1) 0px, rgba(245,243,239,0.96) 9.6px, rgba(245,243,239,0.84) 20px, rgba(245,243,239,0.68) 30.4px, rgba(245,243,239,0.5) 40px, rgba(245,243,239,0.32) 49.6px, rgba(245,243,239,0.16) 60px, rgba(245,243,239,0.04) 70.4px, rgba(245,243,239,0) 80px), linear-gradient(to top, rgba(245,243,239,0.92) 0%, rgba(245,243,239,0.55) 45%, rgba(245,243,239,0) 85%)}
+}
+@media (max-width: 1060px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .hsc,html.hell .hsc:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){border-top-color:rgba(20,20,20,0.288)}
+}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ko2-grid,html.hell .ko2-grid:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){background-image:linear-gradient(rgba(245,243,239,1) 0px, rgba(245,243,239,1) 260px, rgba(245,243,239,1) calc(100% - 200px), rgba(245,243,239,1) 100%)}
+@media (min-width: 1800px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:first-child::after{background-image:linear-gradient(to right, rgba(245,243,239,1) 0px, rgba(245,243,239,0.84) 25%, rgba(245,243,239,0.5) 50%, rgba(245,243,239,0.16) 75%, transparent)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .ac:last-child::after{background-image:linear-gradient(to left, rgba(245,243,239,1) 0px, rgba(245,243,239,0.84) 25%, rgba(245,243,239,0.5) 50%, rgba(245,243,239,0.16) 75%, transparent)}
+}
+@media (max-width: 900px){
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .pzrole,html.hell .pzrole:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,0.84)}
+}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .cb-decline,html.hell .cb-decline:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1);border-top-color:rgba(20,20,20,0.720);border-right-color:rgba(20,20,20,0.720);border-bottom-color:rgba(20,20,20,0.720);border-left-color:rgba(20,20,20,0.720)}
+html.hell :is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section) .mapo,html.hell .mapo:is(#nav,#hero,#pz,#methode,#ang,#vtr,#trjb,#pak,#gal,#ko,#ig,.sv-line,#cookie-banner,.legal-section){color:rgba(20,20,20,1)}
+html.hell,html.hell body{background:#f5f3ef}
+html.hell #ko,html.hell #gal,html.hell #ko .ko2-form,html.hell #ko>div{background-color:#f5f3ef!important}
+html.hell :is(#methode,#ang,#trjb,#pak,#gal,#ko) h2[style],html.hell #trjb [style*="color:#fff"],html.hell #ko a[style]{color:#141414!important}
+html.hell #pz{background:#fff}
+html.hell #trjb{background:#fff}
+html.hell .jbimg::after{background:linear-gradient(90deg,rgba(255,255,255,0) 55%,#fff 100%)}
+html.hell .ac{background:#f5f3ef}html.hell .ac img{filter:none}
+html.hell .hbg{filter:brightness(.8)}
+html.hell .hov{background:linear-gradient(to right,#f5f3ef 0,#f5f3ef 30%,rgba(245,243,239,.9) 40%,rgba(245,243,239,0) 66%)}
+html.hell .hrgt .hsn{color:#fff}html.hell .hrgt .hsl{color:rgba(255,255,255,.85)}
+html.hell .sarr{color:rgba(255,255,255,.7)}
+html.hell .gi-ov{background:rgba(0,0,0,.05)}
+@media(max-width:1060px){
+ html.hell .hov{background:linear-gradient(to bottom,rgba(245,243,239,0) 8%,rgba(245,243,239,.92) 34%,#f5f3ef 44%)}
+ html.hell .hrgt .hsn{color:#141414}html.hell .hrgt .hsl,html.hell .sarr{color:rgba(20,20,20,.75)}
+ html.hell .jbimg::after{background:linear-gradient(to bottom,rgba(255,255,255,0) 60%,#fff 100%)}
+}
+html.hell #nav.bg{background:rgba(255,255,255,.95)!important;border-bottom:1px solid rgba(20,20,20,.12)!important}
+html.hell #nav .nm a:not(.nc){color:rgba(20,20,20,.75)!important}html.hell #nav .nm a.aktiv,html.hell #nav .nm a[aria-current]{color:#141414!important}
+html.hell #nav .nm a.nc,html.hell .pkb,html.hell .br{color:#fff!important}
+html.hell .ham span{background:#141414!important}
+html.hell .hbg{filter:brightness(.62)!important}
+html.hell .hov{background:linear-gradient(to right,#f5f3ef 0,#f5f3ef 34%,rgba(245,243,239,.86) 43%,rgba(245,243,239,.45) 54%,rgba(245,243,239,0) 68%)!important}
+html.hell .hrgt .hsn{color:#fff!important}html.hell .hrgt .hsl{color:rgba(255,255,255,.9)!important}html.hell .hrgt em{color:#fff}
+html.hell .hrgt::before{display:none}
+html.hell .vtr,html.hell #vtr{background:#f5f3ef!important}
+html.hell .vtr :is(.vtn){color:#141414!important}
+html.hell #ko .ko2-form :is(input,select,textarea){background:#fff!important;border-color:rgba(20,20,20,.22)!important}
+html.hell :is(.mc,.pki,.pkc,.pk){border-color:rgba(20,20,20,.16)!important}
+html.hell :is(.mp,.hsub,.pkd,.igs,.kfs,.jbrl,.pzrole){color:#4a4a4a!important;font-weight:400}
+html.hell .ey{color:#C8102E}
+@media(min-width:1061px){html.hell .hlft .hsub{max-width:420px}
+ html.hell #nav:not(.bg) .nm a:not(.nc){color:#fff!important}}
+@media(max-width:1060px){
+ html.hell .hov{background:linear-gradient(to bottom,rgba(245,243,239,0) 6%,rgba(245,243,239,.93) 30%,#f5f3ef 40%)!important}
+ html.hell .hrgt .hsn{color:#141414!important}html.hell .hrgt .hsl,html.hell .sarr{color:rgba(20,20,20,.75)!important}html.hell .hrgt em{color:#C8102E}
+ html.hell #nav:not(.bg) .ham span{background:#fff!important}
+}
+html.hell #nav.bg{background-image:none!important}
+html.hell #ctb::after{background:linear-gradient(to bottom,rgba(245,243,239,0) 0,rgba(245,243,239,.04) 30%,rgba(245,243,239,.2) 55%,rgba(245,243,239,.55) 76%,rgba(245,243,239,.86) 91%,#f5f3ef 100%)!important;height:170px!important}
+html.hell .vtr :is(.vtl,.vtl *){color:#4a4a4a!important}html.hell .vtr .vtn{color:#141414!important}html.hell .vtr .ey{color:#C8102E}
+html.hell .vtr :is(.vtr,.vtl,.vtp,.vtb){border-color:rgba(20,20,20,.14)!important}
+@media(min-width:1061px){html.hell #nav:not(.bg){background:rgba(245,243,239,.94)!important}html.hell #nav:not(.bg) .nm a:not(.nc){color:rgba(20,20,20,.75)!important}}
+html.hell :is(#methode,.mg,.mc,#ig,#ko,#ctb,.ac,.agr){border-color:rgba(20,20,20,.14)!important}
+html.hell #ig{border-bottom:0!important}
+html.hell #ctb::after{bottom:-2px}
+html.hell .pkbd,html.hell #pak [style*="linear-gradient(135deg"]{background:#141414!important;color:#fff!important}
+html.hell #pak p{color:#4a4a4a!important}
+html.hell .sv-line{opacity:.35}
+
+/* --- Genaues Gegenteil: was weiss war, wird schwarz und umgekehrt --- */
+/* Daniel schwarz */
+html.hell #trdk{background:#111!important}html.hell .dkimg{background-color:#111}
+html.hell .dknm{color:#fff!important}html.hell #trdk .dkrl{color:rgba(255,255,255,.72)!important}
+html.hell #trdk .ql li{color:rgba(255,255,255,.88)!important}
+html.hell #trdk .pl{color:#fff;background:rgba(200,16,46,.28);border-color:rgba(200,16,46,.75)}
+html.hell #trdk .bgr{background:var(--r);color:#fff}
+html.hell #trdk .ey{color:#C8102E}
+/* Bewertungen getauscht */
+html.hell .tbig,html.hell .tcd.tdk{background:#fff!important}
+html.hell .tcd:not(.tdk){background:#111!important}
+html.hell :is(.tbig .tbq,.tdk .tcq){color:#2a2a2a!important}html.hell :is(.tbig .tbn,.tdk .tcn){color:#111!important}html.hell :is(.tbig .tbro,.tdk .tcr){color:#555!important}
+html.hell .tcd:not(.tdk) .tcq{color:rgba(255,255,255,.82)!important}html.hell .tcd:not(.tdk) .tcn{color:#fff!important}html.hell .tcd:not(.tdk) .tcr{color:rgba(255,255,255,.68)!important}
+html.hell .tcd:not(.tdk) :is(.tcs){color:#C8102E}html.hell .tcd:not(.tdk) .tcsep{background:rgba(255,255,255,.14)}
+html.hell .tbig .tba{border-top-color:rgba(20,20,20,.12)}html.hell .tdk .tcsep{background:rgba(20,20,20,.12)}
+html.hell :is(.tbig,.tdk) .tkb span{border-color:rgba(20,20,20,.25)!important;color:rgba(20,20,20,.65)!important}
+html.hell .tcd:not(.tdk) .tkb span{border-color:rgba(255,255,255,.28)!important;color:rgba(255,255,255,.7)!important}
+/* Schrift auf Rot schwarz */
+html.hell #tes .titr :is(h2,.ey){color:#080808!important}html.hell #tes .titr .ey::before{background:#080808!important}
+html.hell .mqi{color:#080808!important}
+html.hell #trkw :is(.kwnm,.kwey,.kwrl,.ql li){color:#080808!important}html.hell #trkw :is(.kwrl,.ql li){font-weight:600}
+html.hell #trkw .ql li::before,html.hell #trkw .kwdv,html.hell #trkw .kwey::before{background:#080808!important}
+html.hell footer :is(.fta,.ftu a,.ftu li,.fth,.ftc,button,p){color:#080808!important;font-weight:650!important}
+html.hell footer .ftb{border-top-color:rgba(8,8,8,.35)!important}
+html.hell footer .flo img{filter:invert(1)!important}
+/* Naechstes Level hell */
+html.hell .ctbg{filter:saturate(.7) brightness(1.05)!important}
+html.hell .ctov{background:linear-gradient(125deg,rgba(245,225,222,.86),rgba(245,243,239,.9))!important}
+html.hell .cth{color:#141414!important}html.hell .cth em{color:#C8102E!important}html.hell .cts{color:#333!important}
+html.hell #ctb .bo{color:#141414!important;border-color:rgba(20,20,20,.4)!important}
+/* keine Linie vor dem Fuss */
+html.hell footer{border:0!important;margin-top:-1px}html.hell #ig{border-bottom:0!important;box-shadow:none!important}
+html.hell footer{background:linear-gradient(to bottom,rgb(245,243,239) calc(var(--vl)*0),rgb(244,237,234) calc(var(--vl)*0.1),rgb(240,219,219) calc(var(--vl)*0.2),rgb(235,194,197) calc(var(--vl)*0.3),rgb(229,163,171) calc(var(--vl)*0.4),rgb(223,130,143) calc(var(--vl)*0.5),rgb(216,96,114) calc(var(--vl)*0.6),rgb(210,65,88) calc(var(--vl)*0.7),rgb(205,40,66) calc(var(--vl)*0.8),rgb(201,22,51) calc(var(--vl)*0.9),rgb(200,16,46) calc(var(--vl)*1)) #f5f3ef!important;padding-top:var(--vl)!important;box-shadow:0 1px 0 #C8102E}
+@media(max-width:720px){html.hell footer{padding-top:calc(var(--vl) + 6px)!important}}
+html.hell .mg{background:#dad7d0!important}
+html.hell footer :is(.fta,.ftu a,.ftu li,.fth,.ftc,button){color:#000!important;font-weight:700!important}
+html.hell footer :is(.fta,.ftu a,.ftu li){font-size:12.5px}
+html.hell footer{background-color:#C8102E!important}
+html.hell #ig{position:relative;z-index:1;box-shadow:0 2px 0 #f5f3ef!important}
+html.hell #stt.on-red{background:#080808!important;color:#fff!important}
+html.hell #ctb{background-color:#f5f3ef!important}
+html.hell .dkimg::after{content:"";position:absolute;inset:0;z-index:3;pointer-events:none;background:linear-gradient(to left,rgba(17,17,17,0) 72%,rgba(17,17,17,0.043) 75.5%,rgba(17,17,17,0.156) 79%,rgba(17,17,17,0.316) 82.5%,rgba(17,17,17,0.5) 86%,rgba(17,17,17,0.684) 89.5%,rgba(17,17,17,0.844) 93%,rgba(17,17,17,0.957) 96.5%,rgba(17,17,17,1) 100%)}
+@media(max-width:1060px){html.hell .dkimg::after{background:linear-gradient(to bottom,rgba(17,17,17,0) 74%,rgba(17,17,17,0.043) 77.3%,rgba(17,17,17,0.156) 80.5%,rgba(17,17,17,0.316) 83.8%,rgba(17,17,17,0.5) 87%,rgba(17,17,17,0.684) 90.3%,rgba(17,17,17,0.844) 93.5%,rgba(17,17,17,0.957) 96.8%,rgba(17,17,17,1) 100%)}}
+@media(min-width:1061px){html.hell .dkimg::after{background:linear-gradient(to left,rgba(17,17,17,0) 78.6%,rgba(17,17,17,0.043) 81.3%,rgba(17,17,17,0.156) 83.9%,rgba(17,17,17,0.316) 86.6%,rgba(17,17,17,0.5) 89.3%,rgba(17,17,17,0.684) 92%,rgba(17,17,17,0.844) 94.6%,rgba(17,17,17,0.957) 97.3%,rgba(17,17,17,1) 100%)}}
+@media(min-width:1061px){html.hell .dkimg::after{background:linear-gradient(to left,rgba(17,17,17,0) 80.7%,rgba(17,17,17,0.043) 83.1%,rgba(17,17,17,0.156) 85.5%,rgba(17,17,17,0.316) 87.9%,rgba(17,17,17,0.5) 90.3%,rgba(17,17,17,0.684) 92.7%,rgba(17,17,17,0.844) 95.2%,rgba(17,17,17,0.957) 97.6%,rgba(17,17,17,1) 100%)}}
+
+/* Logo oben mit dunkler Schrift */
+html.hell .nl img{content:url(../images/logo-nav-hell.png)}
+html.hell{color-scheme:light}
+/* Handymenue hell */
+html.hell .mob{background:#f5f3ef}html.hell .mob a{color:#141414}
+html.hell.menue-offen #nav,html.hell.menue-offen #nav.bg{background:transparent!important;border-color:transparent!important}
+html.hell.menue-offen #nav .ham span{background:#141414!important}
+/* Sonne/Mond */
+html.hell .sm{color:#3a3a3a}html.hell .sm:hover{color:#141414}
+@media(max-width:1060px){html.hell #nav:not(.bg) .sm{color:#fff}html.hell.menue-offen #nav .sm{color:#141414!important}}
+html.hell .legal-section em[style]{color:rgba(20,20,20,.65)!important}
+html.hell .legal-section strong[style]{color:#141414!important}
+/* Kleine Schrift auf Rot weiss (besser lesbar), grosse Ueberschriften bleiben schwarz */
+html.hell #trkw :is(.kwey,.kwrl,.ql li){color:#fff!important}html.hell #trkw :is(.kwrl,.ql li){font-weight:400}
+html.hell #trkw .ql li::before,html.hell #trkw .kwey::before{background:rgba(255,255,255,.75)!important}
+html.hell footer :is(.fta,.ftu a,.ftu li,.fth,.ftc,button,p){color:#fff!important;font-weight:600!important}
+html.hell footer .ftb{border-top-color:rgba(255,255,255,.35)!important}
+@media(min-width:721px){html.hell #tes .titr .ey{color:#fff!important}html.hell #tes .titr .ey::before{background:#fff!important}}
+
+/* --- Durchsicht hell --- */
+/* Galerie klar statt milchig */
+html.hell .gi-ov{background:transparent!important}html.hell .gi img{opacity:1!important;filter:none!important}
+/* Zahlen bei "Die Methode" vollstaendig */
+html.hell .mn{background:none!important;-webkit-text-fill-color:rgba(20,20,20,.09)!important;opacity:1!important}
+/* Demnaechst-Paket lesbar */
+html.hell details.pk[style*=opacity]{opacity:1!important;background:#faf9f6!important}
+html.hell details.pk[style*=opacity] :is(.pkn,.pkd,.pkm){color:#555!important}
+html.hell .pkp{color:rgba(20,20,20,.7)!important;border-color:rgba(20,20,20,.3)!important}
+/* Cookie-Hinweis: weicher Schatten */
+html.hell #cookie-banner{box-shadow:0 -6px 28px rgba(20,20,20,.12)!important}
+html.hell .mqi::after{color:rgba(8,8,8,.6)!important}
+html.hell .vto::after{color:rgba(20,20,20,.55)!important}
+html.hell .kwdv{background:rgba(255,255,255,.6)!important}
+@media(max-width:900px){html.hell .pzcard{background:none!important}}
+/* Pfeile und Nummern auf den Angebotsbildern */
+html.hell .aarr{background:rgba(255,255,255,.9);border-color:transparent!important;color:#141414!important}
+@media(min-width:1061px){html.hell .hrgt em{color:#C8102E!important}}
+/* Kleine Handys: erste Zeile nicht auf dem dunklen Foto */
+@media(max-width:720px) and (max-height:700px),(max-width:360px){html.hell .hkick{color:#fff!important;text-shadow:0 1px 6px rgba(0,0,0,.55)}}
+/* Mauszeiger drueber */
+@media(hover:hover){
+html.hell #nav .nm a.nc:hover,html.hell .br:hover,html.hell .fsb:hover,html.hell .cb-accept:hover,html.hell .maps-consent-btn:hover{background:#141414!important;border-color:#141414!important;color:#fff!important}
+html.hell #nav .nm a:not(.nc):hover,html.hell .legal-back:hover,html.hell .koiv a:hover{color:#C8102E!important}
+html.hell .bo:hover,html.hell #ctb .bo:hover,html.hell .cb-decline:hover{border-color:#141414!important;color:#141414!important;background:rgba(20,20,20,.06)}
+html.hell .igbtn:hover{background:var(--r)!important;border-color:var(--r)!important;color:#fff!important}
+html.hell .mc:hover{background:#fff!important}html.hell .mc:hover .mn{-webkit-text-fill-color:rgba(200,16,46,.16)!important}
+html.hell summary.pks2:hover{background:rgba(20,20,20,.03)!important}
+html.hell .ac:hover img{filter:brightness(1.05) saturate(.6)!important}
+html.hell .ac:hover{box-shadow:0 18px 50px rgba(20,20,20,.25)!important}
+html.hell .ac:hover .aarr{background:var(--r)!important;color:#fff!important}
+html.hell #trdk .bgr:hover,html.hell #trjb .bgr:hover{background:#fff!important;border-color:#fff!important;color:#141414!important}
+html.hell #trjb .bgr:hover{background:#141414!important;border-color:#141414!important;color:#fff!important}
+html.hell .iglogo:hover{background:#141414!important;color:#fff!important;border-color:#141414!important}
+}
